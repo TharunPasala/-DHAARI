@@ -1,0 +1,10 @@
+{
+  "name": "DHAARI — Learning to Livelihood",
+  "short_name": "DHAARI",
+  "description": "Multilingual, offline-first Learning-to-Livelihood platform for rural students in India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#27694e",
+  "icons": []
+}

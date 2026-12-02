@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: dhaari-api
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: dhaari-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DHAARI_AUTH_SECRET
+        generateValue: true
+      - key: DHAARI_DOCUMENT_ENCRYPTION_KEY
+        sync: false
+      - key: DHAARI_DATABASE_PATH
+        value: /var/data/dhaari.sqlite
+      - key: DHAARI_VIDEO_UPLOAD_DIR
+        value: /var/data/videos
+      - key: DHAARI_PRIVATE_DOCUMENT_DIR
+        value: /var/data/private-documents

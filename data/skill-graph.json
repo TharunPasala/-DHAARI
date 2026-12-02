@@ -1,0 +1,3276 @@
+{
+  "_note": "Demo skill-occupation graph. Codes are NCO-2015 4-digit unit groups (aligned with ISCO-08). Verify against the official NCO-2015 list before production use. Course references (DIKSHA, SWAYAM, Skill India Digital) are sample pathway placeholders, not live API feeds.",
+  "skills": [
+    {
+      "id": "electronics-repair",
+      "label": "Phone and electronics repair",
+      "description": "Diagnosing and fixing mobile phones, chargers, radios, fans, or household electronics.",
+      "keywords": [
+        "phone",
+        "mobile",
+        "repair",
+        "fix",
+        "electronics",
+        "charger",
+        "radio",
+        "tv",
+        "screen",
+        "battery",
+        "marammat",
+        "బాగు",
+        "ఫోన్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "computer-basics",
+      "label": "Computer and internet use",
+      "description": "Using computers, smartphones, internet search, typing, forms, or spreadsheets.",
+      "keywords": [
+        "computer",
+        "laptop",
+        "internet",
+        "typing",
+        "online",
+        "excel",
+        "software",
+        "app",
+        "digital",
+        "form",
+        "కంప్యూటర్"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "troubleshooting",
+      "label": "Troubleshooting",
+      "description": "Figuring out why a device, machine, or process is not working and solving it step by step.",
+      "keywords": [
+        "troubleshoot",
+        "problem",
+        "solve",
+        "fix",
+        "debug",
+        "check",
+        "test",
+        "fault",
+        "సమస్య"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "bookkeeping",
+      "label": "Bookkeeping",
+      "description": "Tracking money, bills, shop accounts, inventory, and daily calculations accurately.",
+      "keywords": [
+        "account",
+        "accounts",
+        "bookkeeping",
+        "ledger",
+        "money",
+        "calculate",
+        "maths",
+        "math",
+        "hisab",
+        "khata",
+        "bill",
+        "లెక్కలు"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "customer-service",
+      "label": "Customer service",
+      "description": "Helping buyers, answering questions politely, and handling orders at a shop or counter.",
+      "keywords": [
+        "customer",
+        "customers",
+        "shop",
+        "kirana",
+        "sell",
+        "sales",
+        "counter",
+        "dukaan",
+        "buyer",
+        "కొనుగోలు",
+        "షాప్"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "small-business",
+      "label": "Running a small business",
+      "description": "Managing a family shop, stall, or micro-enterprise including pricing and stock.",
+      "keywords": [
+        "business",
+        "shop",
+        "kirana",
+        "stall",
+        "sell",
+        "entrepreneur",
+        "dukaan",
+        "vyapar",
+        "వ్యాపారం"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "stitching",
+      "label": "Stitching and tailoring",
+      "description": "Sewing, altering clothes, embroidery, cutting fabric, and operating a sewing machine.",
+      "keywords": [
+        "stitch",
+        "stitching",
+        "tailor",
+        "tailoring",
+        "sewing",
+        "embroidery",
+        "clothes",
+        "silai",
+        "blouse",
+        "కుట్టు"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "drawing-design",
+      "label": "Drawing and design",
+      "description": "Sketching, poster making, rangoli, pattern design, or visual creativity.",
+      "keywords": [
+        "draw",
+        "drawing",
+        "design",
+        "paint",
+        "art",
+        "rangoli",
+        "poster",
+        "sketch",
+        "చిత్రం",
+        "డిజైన్"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "farming",
+      "label": "Farming",
+      "description": "Growing crops, managing soil, irrigation, seeds, or helping with family agriculture.",
+      "keywords": [
+        "farm",
+        "farming",
+        "crop",
+        "crops",
+        "paddy",
+        "field",
+        "agriculture",
+        "vegetable",
+        "kheti",
+        "fasal",
+        "వ్యవసాయం",
+        "పంట"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "aquaculture",
+      "label": "Fish and prawn farming",
+      "description": "Managing fish or prawn ponds, feeding schedules, and water quality checks.",
+      "keywords": [
+        "fish",
+        "prawn",
+        "shrimp",
+        "pond",
+        "aquaculture",
+        "చేపలు",
+        "రొయ్యలు"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "electrical-wiring",
+      "label": "Electrical wiring",
+      "description": "Installing or repairing switches, fans, lights, and safe household wiring.",
+      "keywords": [
+        "wiring",
+        "electric",
+        "electrical",
+        "fan",
+        "switch",
+        "light",
+        "bijli",
+        "wire",
+        "కరెంట్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "caregiving",
+      "label": "Caring for people",
+      "description": "Looking after elderly family members, children, or helping with basic health & first aid.",
+      "keywords": [
+        "care",
+        "caring",
+        "elderly",
+        "sick",
+        "nurse",
+        "health",
+        "first aid",
+        "seva",
+        "సేవ"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "teaching",
+      "label": "Teaching and explaining",
+      "description": "Explaining school lessons, helping younger siblings or neighbours study, or tutoring.",
+      "keywords": [
+        "teach",
+        "teaching",
+        "tuition",
+        "explain",
+        "children",
+        "kids",
+        "tutor",
+        "padhana",
+        "చదువు",
+        "బోధన"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "communication",
+      "label": "Communication",
+      "description": "Speaking clearly, translating, helping neighbours fill forms, or coordinating people.",
+      "keywords": [
+        "talk",
+        "speak",
+        "communication",
+        "telugu",
+        "hindi",
+        "marathi",
+        "tamil",
+        "kannada",
+        "malayalam",
+        "english",
+        "help",
+        "people",
+        "మాట్లాడటం"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "plumbing",
+      "label": "Plumbing and pipe fitting",
+      "description": "Fixing taps, pipes, handpumps, tanks, and water connections at home or in the village.",
+      "keywords": [
+        "plumbing",
+        "plumber",
+        "pipe",
+        "pipes",
+        "tap",
+        "handpump",
+        "water tank",
+        "leakage",
+        "నల్లా",
+        "ప్లంబింగ్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "carpentry",
+      "label": "Carpentry and woodwork",
+      "description": "Making and repairing doors, windows, furniture, and other wooden items.",
+      "keywords": [
+        "carpentry",
+        "carpenter",
+        "wood",
+        "woodwork",
+        "furniture",
+        "door",
+        "window frame",
+        "badhai",
+        "వడ్రంగి"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "masonry",
+      "label": "Masonry and construction",
+      "description": "Laying bricks, plastering, tiling, and helping build or repair houses.",
+      "keywords": [
+        "mason",
+        "masonry",
+        "bricks",
+        "brick",
+        "plaster",
+        "plastering",
+        "tiles",
+        "tiling",
+        "construction",
+        "building work",
+        "రాతి పని",
+        "తాపీ"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "welding",
+      "label": "Welding and metalwork",
+      "description": "Joining and shaping metal for gates, grills, farm tools, and repairs.",
+      "keywords": [
+        "welding",
+        "welder",
+        "metalwork",
+        "gate",
+        "grill",
+        "iron work",
+        "lathe",
+        "వెల్డింగ్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "two-wheeler-repair",
+      "label": "Motorcycle and vehicle repair",
+      "description": "Servicing bikes, scooters, cycles, tractors, and fixing punctures or engine problems.",
+      "keywords": [
+        "motorcycle",
+        "bike repair",
+        "scooter",
+        "puncture",
+        "mechanic",
+        "engine",
+        "tractor repair",
+        "cycle repair",
+        "garage",
+        "బైక్",
+        "మెకానిక్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "driving",
+      "label": "Driving and transport",
+      "description": "Driving autos, cars, tractors, or goods vehicles safely and knowing local routes.",
+      "keywords": [
+        "driving",
+        "driver",
+        "auto rickshaw",
+        "autorickshaw",
+        "car",
+        "truck",
+        "tractor",
+        "licence",
+        "license",
+        "డ్రైవింగ్",
+        "డ్రైవర్"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "solar-installation",
+      "label": "Solar and renewable energy",
+      "description": "Installing or maintaining solar panels, solar lamps, pumps, and small batteries.",
+      "keywords": [
+        "solar",
+        "solar panel",
+        "solar lamp",
+        "inverter",
+        "renewable",
+        "సోలార్"
+      ],
+      "category": "Technical & trades"
+    },
+    {
+      "id": "cooking",
+      "label": "Cooking and food preparation",
+      "description": "Preparing meals, snacks, and bulk food with good taste, hygiene, and timing.",
+      "keywords": [
+        "cooking",
+        "cook",
+        "kitchen",
+        "recipe",
+        "chef",
+        "tiffin",
+        "catering",
+        "biryani",
+        "snacks",
+        "వంట"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "baking-sweets",
+      "label": "Baking and sweet making",
+      "description": "Making bread, cakes, traditional sweets, and savouries to sell.",
+      "keywords": [
+        "baking",
+        "bake",
+        "cake",
+        "sweets",
+        "mithai",
+        "bakery",
+        "pickle",
+        "pickles",
+        "స్వీట్స్",
+        "పచ్చళ్ళు"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "food-processing",
+      "label": "Food processing and preservation",
+      "description": "Turning farm produce into packaged goods like flour, spices, jams, and dried foods.",
+      "keywords": [
+        "food processing",
+        "masala",
+        "spices",
+        "flour mill",
+        "papad",
+        "dry fruits",
+        "packaging food",
+        "jam",
+        "millet",
+        "మసాలా"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "dairy-livestock",
+      "label": "Dairy and livestock rearing",
+      "description": "Looking after cows, buffaloes, goats, and poultry, including milking and feeding.",
+      "keywords": [
+        "dairy",
+        "milk",
+        "milking",
+        "cow",
+        "cattle",
+        "buffalo",
+        "goat",
+        "poultry",
+        "hen",
+        "livestock",
+        "పాలు",
+        "ఆవు",
+        "గొర్రెలు"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "horticulture",
+      "label": "Gardening and horticulture",
+      "description": "Growing fruits, flowers, vegetables, nursery plants, and managing kitchen gardens.",
+      "keywords": [
+        "garden",
+        "gardening",
+        "nursery",
+        "flowers",
+        "fruit",
+        "mango",
+        "horticulture",
+        "plants",
+        "terrace garden",
+        "తోట",
+        "పూలు"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "organic-farming",
+      "label": "Organic and natural farming",
+      "description": "Using compost, bio-fertilisers, and natural pest control instead of chemicals.",
+      "keywords": [
+        "organic",
+        "compost",
+        "vermicompost",
+        "natural farming",
+        "bio fertiliser",
+        "manure",
+        "zero budget",
+        "సేంద్రీయ"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "irrigation-water",
+      "label": "Irrigation and water management",
+      "description": "Managing borewells, drip lines, canals, and water saving for crops.",
+      "keywords": [
+        "irrigation",
+        "drip",
+        "borewell",
+        "motor pump",
+        "canal",
+        "water management",
+        "sprinkler",
+        "నీటిపారుదల",
+        "బోరు"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "beekeeping",
+      "label": "Beekeeping and honey",
+      "description": "Maintaining beehives and collecting and selling honey and wax.",
+      "keywords": [
+        "beekeeping",
+        "honey",
+        "beehive",
+        "bees",
+        "తేనె"
+      ],
+      "category": "Farming & rural"
+    },
+    {
+      "id": "handicrafts",
+      "label": "Handicrafts and weaving",
+      "description": "Making crafts, handloom cloth, baskets, pottery, or bamboo and clay products.",
+      "keywords": [
+        "handicraft",
+        "handloom",
+        "weaving",
+        "weaver",
+        "pottery",
+        "clay",
+        "bamboo",
+        "basket",
+        "kondapalli",
+        "crafts",
+        "చేనేత",
+        "కళాకృతులు"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "beauty-wellness",
+      "label": "Beauty and wellness",
+      "description": "Doing haircuts, mehndi, facials, bridal makeup, and grooming services.",
+      "keywords": [
+        "beauty",
+        "parlour",
+        "parlor",
+        "salon",
+        "haircut",
+        "mehndi",
+        "henna",
+        "makeup",
+        "facial",
+        "bridal",
+        "బ్యూటీ",
+        "గోరింట"
+      ],
+      "category": "Food & crafts"
+    },
+    {
+      "id": "tutoring-languages",
+      "label": "Language and spoken English",
+      "description": "Speaking, teaching, or translating between languages such as Telugu, Hindi, and English.",
+      "keywords": [
+        "spoken english",
+        "translate",
+        "translation",
+        "interpreter",
+        "bilingual",
+        "language teacher",
+        "ఇంగ్లీష్ నేర్పడం"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "data-entry",
+      "label": "Typing and data entry",
+      "description": "Entering records into forms and spreadsheets quickly and accurately.",
+      "keywords": [
+        "data entry",
+        "typing speed",
+        "typist",
+        "spreadsheet",
+        "records",
+        "ms word",
+        "form filling",
+        "డేటా ఎంట్రీ"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "mobile-apps-web",
+      "label": "Basic web and app skills",
+      "description": "Using or building simple websites, social media pages, and mobile apps.",
+      "keywords": [
+        "website",
+        "web design",
+        "html",
+        "coding",
+        "programming",
+        "python",
+        "javascript",
+        "app development",
+        "instagram page",
+        "కోడింగ్"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "digital-payments",
+      "label": "Digital payments and banking",
+      "description": "Using UPI, bank apps, and helping others with online payments and bank services.",
+      "keywords": [
+        "upi",
+        "phonepe",
+        "gpay",
+        "google pay",
+        "paytm",
+        "net banking",
+        "atm",
+        "digital payment",
+        "bank work",
+        "ఆన్‌లైన్ చెల్లింపు"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "social-media-marketing",
+      "label": "Social media and marketing",
+      "description": "Promoting products using WhatsApp, Instagram, posters, and word of mouth.",
+      "keywords": [
+        "whatsapp business",
+        "marketing",
+        "promotion",
+        "advertising",
+        "social media",
+        "reels",
+        "facebook page",
+        "youtube channel",
+        "మార్కెటింగ్"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "photo-video",
+      "label": "Photography and video editing",
+      "description": "Taking photos, filming events, and editing videos or reels.",
+      "keywords": [
+        "photography",
+        "photographer",
+        "camera",
+        "video editing",
+        "videography",
+        "reels",
+        "photo",
+        "ఫోటోగ్రఫీ",
+        "వీడియో",
+        "videos",
+        "edit video",
+        "edit videos",
+        "filming",
+        "shooting videos"
+      ],
+      "category": "Digital & office"
+    },
+    {
+      "id": "music-performing",
+      "label": "Music, dance and performing arts",
+      "description": "Singing, playing instruments, dancing, folk arts, or hosting programmes.",
+      "keywords": [
+        "singing",
+        "song",
+        "music",
+        "harmonium",
+        "dholak",
+        "dance",
+        "folk",
+        "drama",
+        "anchoring",
+        "సంగీతం",
+        "నాట్యం"
+      ],
+      "category": "Community & arts"
+    },
+    {
+      "id": "sports-fitness",
+      "label": "Sports, yoga and fitness",
+      "description": "Playing or coaching sports, yoga, and fitness for friends or children.",
+      "keywords": [
+        "cricket",
+        "kabaddi",
+        "kho kho",
+        "yoga",
+        "fitness",
+        "coach",
+        "coaching",
+        "athletics",
+        "gym",
+        "క్రీడలు",
+        "యోగా"
+      ],
+      "category": "Community & arts"
+    },
+    {
+      "id": "health-assistance",
+      "label": "Health and community outreach",
+      "description": "Supporting ASHA or anganwadi work, health camps, vaccination awareness, and nutrition.",
+      "keywords": [
+        "asha",
+        "anganwadi",
+        "health camp",
+        "vaccination",
+        "nutrition",
+        "community health",
+        "hygiene",
+        "midwife",
+        "ఆశా",
+        "ఆరోగ్యం"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "pharmacy-assistance",
+      "label": "Pharmacy and medical shop help",
+      "description": "Knowing medicines, reading prescriptions, and helping at a medical shop.",
+      "keywords": [
+        "pharmacy",
+        "medical shop",
+        "medicine",
+        "tablets",
+        "prescription",
+        "chemist",
+        "మందులు"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "elder-disability-care",
+      "label": "Elder and disability support",
+      "description": "Assisting elderly or differently-abled people with daily needs and mobility.",
+      "keywords": [
+        "disability",
+        "wheelchair",
+        "elder care",
+        "old age",
+        "bedridden",
+        "physiotherapy",
+        "attendant",
+        "వృద్ధులు"
+      ],
+      "category": "Care, health & learning"
+    },
+    {
+      "id": "security-services",
+      "label": "Security and safety",
+      "description": "Guarding premises, fire safety, first response, and keeping a place safe.",
+      "keywords": [
+        "security guard",
+        "guard",
+        "watchman",
+        "fire safety",
+        "safety",
+        "night duty",
+        "cctv",
+        "సెక్యూరిటీ"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "housekeeping-hospitality",
+      "label": "Housekeeping and hospitality",
+      "description": "Cleaning, room service, hotel or guest-house work, and serving guests.",
+      "keywords": [
+        "housekeeping",
+        "hotel",
+        "guest house",
+        "hospitality",
+        "waiter",
+        "cleaning",
+        "room service",
+        "lodge",
+        "హోటల్"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "tourism-guiding",
+      "label": "Tourism and local guiding",
+      "description": "Showing visitors around temples, beaches, and heritage places and sharing local history.",
+      "keywords": [
+        "tour guide",
+        "tourism",
+        "tourist",
+        "temple guide",
+        "heritage",
+        "homestay",
+        "travel",
+        "పర్యాటకం"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "delivery-logistics",
+      "label": "Delivery and logistics",
+      "description": "Delivering goods, managing stock movement, and knowing local routes and addresses.",
+      "keywords": [
+        "delivery",
+        "courier",
+        "logistics",
+        "warehouse",
+        "packing",
+        "loading",
+        "supply",
+        "డెలివరీ"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "community-leadership",
+      "label": "Community leadership",
+      "description": "Organising self-help groups, village committees, and collective activities.",
+      "keywords": [
+        "self help group",
+        "shg",
+        "sarpanch",
+        "committee",
+        "volunteer",
+        "leader",
+        "organise",
+        "organize",
+        "ward",
+        "mahila mandal",
+        "స్వయం సహాయక",
+        "నాయకత్వం"
+      ],
+      "category": "Community & arts"
+    },
+    {
+      "id": "financial-literacy",
+      "label": "Financial literacy and micro-finance",
+      "description": "Handling savings groups, loans, insurance, and government scheme paperwork.",
+      "keywords": [
+        "savings",
+        "loan",
+        "microfinance",
+        "insurance",
+        "chit",
+        "scheme",
+        "subsidy",
+        "pension",
+        "పొదుపు",
+        "రుణం"
+      ],
+      "category": "Business & service"
+    },
+    {
+      "id": "recycling-waste",
+      "label": "Recycling and waste management",
+      "description": "Segregating waste, composting, and collecting recyclables for reuse or sale.",
+      "keywords": [
+        "recycling",
+        "waste",
+        "scrap",
+        "garbage",
+        "segregation",
+        "plastic collection",
+        "kabadi",
+        "చెత్త"
+      ],
+      "category": "Community & arts"
+    }
+  ],
+  "occupations": [
+    {
+      "code": "7421",
+      "title": "Electronics mechanics and servicers",
+      "description": "Inspect, test, and repair mobile phones, chargers, small appliances, and consumer electronics.",
+      "skills": [
+        "electronics-repair",
+        "troubleshooting",
+        "electrical-wiring"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "ITI Electronics Mechanic / PMKVY Mobile Repair Certificate"
+      ],
+      "localOpportunities": [
+        "Local mobile & appliance repair shops",
+        "District service centres",
+        "Self-employed village repair kiosk"
+      ],
+      "nextSteps": [
+        "Find an electronics or mobile-repair course on Skill India Digital",
+        "Look for a local repair shop apprenticeship"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Government ITI",
+          "Jan Shikshan Sansthan (JSS)",
+          "PMKVY Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Basic Electronics & Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Mobile Phone Hardware & Soldering",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Local Repair Shop Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7422",
+      "title": "ICT installers and servicers",
+      "description": "Set up, maintain, and troubleshoot broadband routers, solar/ICT equipment, and village digital kiosks.",
+      "skills": [
+        "electronics-repair",
+        "computer-basics",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 10/12 pass",
+        "NSQF Level 4 Field Technician Computing & Peripherals"
+      ],
+      "localOpportunities": [
+        "BharatNet / local ISP technician",
+        "Common Service Centre (CSC) support",
+        "District IT hardware vendor"
+      ],
+      "nextSteps": [
+        "Learn basic computer hardware and networking",
+        "Ask about apprenticeships with local internet providers"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "4–6 months",
+        "institutions": [
+          "State Skill Development Corporation",
+          "Polytechnic / ITI"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Computer Hardware & OS Basics",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Practical",
+            "title": "Networking & Router Setup",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Placement",
+            "title": "Field Technician Apprenticeship",
+            "platform": "Local ISP / CSC",
+            "duration": "8 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3512",
+      "title": "ICT user support technicians",
+      "description": "Help citizens and small offices use smartphones, digital payments, government portals, and office software.",
+      "skills": [
+        "computer-basics",
+        "troubleshooting",
+        "communication",
+        "customer-service"
+      ],
+      "qualifications": [
+        "Class 10/12 pass",
+        "Digital Literacy / CCC Certificate"
+      ],
+      "localOpportunities": [
+        "Village Secretariat / Grama Sachivalayam helper",
+        "CSC Digital Seva operator",
+        "School computer lab assistant"
+      ],
+      "nextSteps": [
+        "Build computer basics through a free online course",
+        "Practise helping others set up phones and apps"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "NIELIT / CSC Academy",
+          "District Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Digital Productivity & Citizen Services",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Practice",
+            "title": "Customer Support & Troubleshooting",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "4311",
+      "title": "Accounting and bookkeeping clerks",
+      "description": "Maintain daily cashbooks, GST/billing records, and inventory accounts for shops, cooperatives, or FPOs.",
+      "skills": [
+        "bookkeeping",
+        "computer-basics"
+      ],
+      "qualifications": [
+        "Class 10/12 (Commerce helpful)",
+        "Tally / Accounts Assistant NSQF Certificate"
+      ],
+      "localOpportunities": [
+        "Farmer Producer Organisations (FPOs)",
+        "Local wholesale & kirana stores",
+        "SHG / Cooperative society bookkeeper"
+      ],
+      "nextSteps": [
+        "Learn spreadsheet basics",
+        "Take a bookkeeping or accounts assistant course"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–5 months",
+        "institutions": [
+          "RSETI (Rural Self Employment Training Institute)",
+          "Skill India Partner"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Practical Bookkeeping & Cashbooks",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Digital",
+            "title": "Spreadsheets & GST Billing Basics",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5221",
+      "title": "Shopkeepers",
+      "description": "Manage a retail shop, kirana store, or rural enterprise—handling stock, pricing, digital payments, and customers.",
+      "skills": [
+        "small-business",
+        "bookkeeping",
+        "customer-service"
+      ],
+      "qualifications": [
+        "No formal degree required",
+        "RSETI Entrepreneurship Development Programme"
+      ],
+      "localOpportunities": [
+        "Family kirana / agri-input store",
+        "Village e-commerce pickup point",
+        "Micro-enterprise with Mudra support"
+      ],
+      "nextSteps": [
+        "Learn digital payments and stock keeping",
+        "Look for small-business and enterprise support schemes"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–3 months",
+        "institutions": [
+          "District RSETI",
+          "NRLM / State Livelihood Mission"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Core",
+            "title": "Inventory, Margin & UPI Safety",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Growth",
+            "title": "Micro-Enterprise Planning",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5223",
+      "title": "Shop sales assistants",
+      "description": "Assist customers in retail stores, pharmacies, or mandi outlets with product selection and billing.",
+      "skills": [
+        "customer-service",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 8/10 pass",
+        "Retail Sales Associate (RASCI) Certificate"
+      ],
+      "localOpportunities": [
+        "Town retail & textile showrooms",
+        "Agri-supply & medical shops",
+        "Cooperative supermarkets"
+      ],
+      "nextSteps": [
+        "Take a retail sales associate course",
+        "Ask local stores about part-time roles"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "PMKVY Retail Centre",
+          "Local Junior College Vocational Wing"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Core",
+            "title": "Retail Communication & Billing",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7531",
+      "title": "Tailors, dressmakers, furriers and hatters",
+      "description": "Measure, cut, stitch, and alter garments or uniforms for local families, boutiques, and schools.",
+      "skills": [
+        "stitching",
+        "drawing-design",
+        "small-business"
+      ],
+      "qualifications": [
+        "Class 8+ helpful",
+        "Self Employed Tailor (AMHSSC) Certificate"
+      ],
+      "localOpportunities": [
+        "Home-based tailoring unit",
+        "School uniform stitching contracts",
+        "Garment cluster / boutique"
+      ],
+      "nextSteps": [
+        "Join a tailoring or fashion course",
+        "Build a small portfolio of your work"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Jan Shikshan Sansthan",
+          "RSETI Women's Tailoring Batch"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Craft",
+            "title": "Pattern Drafting & Machine Stitching",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Business",
+            "title": "Pricing & Local Boutique Orders",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "2166",
+      "title": "Graphic and multimedia designers",
+      "description": "Create posters, festival banners, product labels, and social media visuals for local businesses and schools.",
+      "skills": [
+        "drawing-design",
+        "computer-basics"
+      ],
+      "qualifications": [
+        "Class 10/12 pass",
+        "Portfolio of designs + Digital Design Certificate"
+      ],
+      "localOpportunities": [
+        "Local print & flex shops",
+        "FPO product packaging design",
+        "Freelance social media design"
+      ],
+      "nextSteps": [
+        "Try free design tools on a phone or computer",
+        "Collect your best drawings into a portfolio"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "SWAYAM Design Courses",
+          "District Skill Hub"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Visuals",
+            "title": "Layout, Colour & Typography Basics",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Tools",
+            "title": "Digital Poster & Packaging Design",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6221",
+      "title": "Aquaculture workers",
+      "description": "Manage fish and prawn ponds, test water quality, monitor feed, and prevent pond diseases.",
+      "skills": [
+        "aquaculture",
+        "farming"
+      ],
+      "qualifications": [
+        "Class 8/10 pass",
+        "Aquaculture Technician (ASCI) Certificate"
+      ],
+      "localOpportunities": [
+        "Coastal & delta prawn/fish farms",
+        "Hatcheries & feed suppliers",
+        "Fisheries cooperative societies"
+      ],
+      "nextSteps": [
+        "Learn pond and water-quality basics",
+        "Ask local fisheries offices about training"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "State Fisheries Training Institute",
+          "Krishi Vigyan Kendra (KVK)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Technical",
+            "title": "Pond Preparation & Water Testing",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6111",
+      "title": "Field crop and vegetable growers",
+      "description": "Apply improved seed selection, soil health, drip irrigation, and market linkage for higher farm income.",
+      "skills": [
+        "farming",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal barrier",
+        "KVK / Organic Farming Certificate"
+      ],
+      "localOpportunities": [
+        "Modernised family farm",
+        "FPO input & marketing coordinator",
+        "Polyhouse / vegetable nursery"
+      ],
+      "nextSteps": [
+        "Learn modern crop and soil practices",
+        "Ask about Krishi Vigyan Kendra trainings near you"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–3 months",
+        "institutions": [
+          "Krishi Vigyan Kendra (KVK)",
+          "State Agriculture University Extension"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Agronomy",
+            "title": "Soil Health & Integrated Pest Management",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7411",
+      "title": "Building and related electricians",
+      "description": "Install, test, and maintain safe household and agricultural electrical wiring, motors, and solar inverters.",
+      "skills": [
+        "electrical-wiring",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "ITI Electrician / Assistant Electrician NSQF"
+      ],
+      "localOpportunities": [
+        "Rural house wiring & pump repair",
+        "Solar rooftop installation teams",
+        "Contract work with licensed electricians"
+      ],
+      "nextSteps": [
+        "Join an electrician course",
+        "Work with a licensed electrician to learn safely"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "6–12 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Power Sector Skill Council"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Safety",
+            "title": "Electrical Safety & Circuit Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Trade",
+            "title": "Domestic Wiring & Motor Maintenance",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "12 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3221",
+      "title": "Nursing associate professionals",
+      "description": "Support clinics, primary health centres, and families with patient care, vitals monitoring, and first aid.",
+      "skills": [
+        "caregiving",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 10/12 (Science helpful)",
+        "General Duty Assistant (GDA) / ANM"
+      ],
+      "localOpportunities": [
+        "Primary Health Centres (PHC)",
+        "District hospitals & clinics",
+        "Home healthcare services"
+      ],
+      "nextSteps": [
+        "Check eligibility for nursing and health-care courses",
+        "Learn first aid"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "4–12 months",
+        "institutions": [
+          "Healthcare Sector Skill Council (HSSC)",
+          "State Nursing School"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Core",
+            "title": "First Aid & Patient Hygiene",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "4 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Clinical",
+            "title": "General Duty Assistant Training",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "12 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5311",
+      "title": "Child care workers",
+      "description": "Support early childhood learning, nutrition tracking, and playful care at anganwadis or creches.",
+      "skills": [
+        "caregiving",
+        "teaching",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 10/12 pass",
+        "ECCE (Early Childhood Care & Education) Certificate"
+      ],
+      "localOpportunities": [
+        "Anganwadi helper / worker",
+        "Village balwadi / pre-primary school",
+        "NGO child learning centres"
+      ],
+      "nextSteps": [
+        "Look into early childhood care courses",
+        "Volunteer at a local anganwadi or school"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "NIOS ECCE Programme",
+          "District ICDS Training Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Early Childhood Nutrition & Play",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          }
+        ]
+      }
+    },
+    {
+      "code": "2341",
+      "title": "Primary school teachers",
+      "description": "Guide foundational literacy and numeracy for young learners in village schools or community learning hubs.",
+      "skills": [
+        "teaching",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 12 pass + D.El.Ed / B.Ed for govt schools"
+      ],
+      "localOpportunities": [
+        "Community tuition / bridge centres",
+        "Private primary schools",
+        "Government school pathway after D.El.Ed"
+      ],
+      "nextSteps": [
+        "Keep strong marks in your main subjects",
+        "Tutor younger students to build experience"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "6–24 months",
+        "institutions": [
+          "DIET (District Institute of Education & Training)",
+          "NIOS / State D.El.Ed"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Pedagogy",
+            "title": "Foundational Literacy & Numeracy (FLN)",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "6 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Qualification",
+            "title": "D.El.Ed Entrance & Preparation",
+            "platform": "SWAYAM (Planned Integration)",
+            "duration": "16 weeks",
+            "type": "Exam prep"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7126",
+      "title": "Plumbers and pipe fitters",
+      "description": "Install and repair water pipes, taps, tanks, and drainage.",
+      "skills": [
+        "plumbing",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 8–10 pass",
+        "ITI Plumber / PMKVY certificate"
+      ],
+      "localOpportunities": [
+        "Local plumbing contractors",
+        "Panchayat water supply schemes",
+        "Self-employed plumber"
+      ],
+      "nextSteps": [
+        "Find a plumber course on Skill India Digital",
+        "Assist a local plumber"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Skill Centre",
+          "Jan Shikshan Sansthan (JSS)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Plumbing Tools & Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Pipe Fitting & Leak Repair",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Apprenticeship with a Local Plumber",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7115",
+      "title": "Carpenters and joiners",
+      "description": "Make and repair doors, windows, and furniture.",
+      "skills": [
+        "carpentry",
+        "drawing-design"
+      ],
+      "qualifications": [
+        "Class 8–10 pass",
+        "ITI Carpenter"
+      ],
+      "localOpportunities": [
+        "Furniture workshops",
+        "Construction sites",
+        "Own workshop"
+      ],
+      "nextSteps": [
+        "Find a carpentry course on Skill India Digital",
+        "Join a furniture workshop as helper"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "4–6 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Skill Centre",
+          "Jan Shikshan Sansthan (JSS)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Wood & Tools Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Furniture Making",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Workshop Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7112",
+      "title": "Bricklayers and related workers",
+      "description": "Build walls, plaster, and tile houses and small structures.",
+      "skills": [
+        "masonry",
+        "small-business"
+      ],
+      "qualifications": [
+        "Class 8 pass",
+        "PMKVY Mason certificate"
+      ],
+      "localOpportunities": [
+        "Housing schemes (PMAY) contractors",
+        "Local builders"
+      ],
+      "nextSteps": [
+        "Find a masonry course on Skill India Digital",
+        "Work under an experienced mason"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Skill Centre",
+          "Jan Shikshan Sansthan (JSS)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Construction Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Masonry & Plastering",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Site Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7212",
+      "title": "Welders and flame cutters",
+      "description": "Weld and fabricate metal gates, grills, and structures.",
+      "skills": [
+        "welding",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "ITI Welder"
+      ],
+      "localOpportunities": [
+        "Fabrication workshops",
+        "Industrial estates"
+      ],
+      "nextSteps": [
+        "Find a welding course",
+        "Apprentice at a fabrication shop"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "4–8 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Skill Centre",
+          "Jan Shikshan Sansthan (JSS)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Metal & Welding Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Arc Welding Practice",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Fabrication Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7231",
+      "title": "Motor vehicle mechanics",
+      "description": "Service and repair bikes, cars, and tractors.",
+      "skills": [
+        "two-wheeler-repair",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "ITI Mechanic Motor Vehicle"
+      ],
+      "localOpportunities": [
+        "Local garages",
+        "Authorised service centres"
+      ],
+      "nextSteps": [
+        "Find an automotive course",
+        "Apprentice at a garage"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "6–12 months",
+        "institutions": [
+          "Government ITI",
+          "PMKVY Skill Centre",
+          "Jan Shikshan Sansthan (JSS)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Engine Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Two-wheeler Servicing",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Garage Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "8322",
+      "title": "Car, taxi and auto drivers",
+      "description": "Drive passengers and goods safely and run a driving business.",
+      "skills": [
+        "driving",
+        "customer-service"
+      ],
+      "qualifications": [
+        "Valid driving licence",
+        "Class 8 pass"
+      ],
+      "localOpportunities": [
+        "Auto and taxi stands",
+        "Ride-hailing platforms",
+        "School transport"
+      ],
+      "nextSteps": [
+        "Get a licence through the RTO",
+        "Join a driver training school"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "Driver Training School",
+          "RTO"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Road Safety Rules",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Licence Preparation",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Supervised Driving Practice",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7413",
+      "title": "Solar and electrical line installers",
+      "description": "Install and maintain solar panels and small power systems.",
+      "skills": [
+        "solar-installation",
+        "electrical-wiring"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "Suryamitra / PMKVY Solar certificate"
+      ],
+      "localOpportunities": [
+        "Solar installers",
+        "Rooftop solar schemes",
+        "Village solar pumps"
+      ],
+      "nextSteps": [
+        "Find a Suryamitra course",
+        "Assist a solar installer"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Government ITI",
+          "NISE / Suryamitra centres"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Electrical Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Solar Panel Installation",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Field Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5120",
+      "title": "Cooks and caterers",
+      "description": "Prepare meals for homes, events, and food businesses.",
+      "skills": [
+        "cooking",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Food Safety (FSSAI) basic training"
+      ],
+      "localOpportunities": [
+        "Catering units",
+        "Hotels and canteens",
+        "Tiffin and tiffin-centre business"
+      ],
+      "nextSteps": [
+        "Take FSSAI food safety training",
+        "Start a small tiffin service"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "Food Craft Institute",
+          "PMKVY Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Kitchen Hygiene",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Cooking at Scale",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Catering Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7611",
+      "title": "Bakers and sweet makers",
+      "description": "Make breads, cakes, and traditional sweets to sell.",
+      "skills": [
+        "baking-sweets",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "FSSAI registration"
+      ],
+      "localOpportunities": [
+        "Local bakeries",
+        "Home bakery business",
+        "Festival sweet stalls"
+      ],
+      "nextSteps": [
+        "Take a baking course",
+        "Register for FSSAI licence"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "Food Craft Institute",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Baking Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Sweets & Savouries",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Home Bakery Setup",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7512",
+      "title": "Food processing workers",
+      "description": "Process and package local produce such as spices, flour, and pickles.",
+      "skills": [
+        "food-processing",
+        "small-business"
+      ],
+      "qualifications": [
+        "Class 8 pass",
+        "FSSAI registration"
+      ],
+      "localOpportunities": [
+        "PMFME micro food enterprises",
+        "Rice and flour mills",
+        "Self-help group units"
+      ],
+      "nextSteps": [
+        "Look into the PM Formalisation of Micro Food Enterprises scheme",
+        "Join an SHG food unit"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–5 months",
+        "institutions": [
+          "JSS",
+          "KVK"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Food Safety Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Processing & Packaging",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Micro-enterprise Setup",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6121",
+      "title": "Livestock and dairy producers",
+      "description": "Raise cattle, buffaloes, goats, or poultry and sell milk or products.",
+      "skills": [
+        "dairy-livestock",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Animal husbandry training"
+      ],
+      "localOpportunities": [
+        "Dairy cooperatives",
+        "Poultry farms",
+        "Animal husbandry department schemes"
+      ],
+      "nextSteps": [
+        "Contact the nearest Krishi Vigyan Kendra",
+        "Join a dairy cooperative"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–6 months",
+        "institutions": [
+          "Krishi Vigyan Kendra (KVK)",
+          "Veterinary college outreach"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Animal Care Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Dairy & Poultry Management",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Cooperative Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6113",
+      "title": "Gardeners and horticultural growers",
+      "description": "Grow fruits, flowers, and nursery plants for sale.",
+      "skills": [
+        "horticulture",
+        "farming"
+      ],
+      "qualifications": [
+        "No formal qualification"
+      ],
+      "localOpportunities": [
+        "Plant nurseries",
+        "Flower and fruit farms",
+        "Landscaping"
+      ],
+      "nextSteps": [
+        "Visit the horticulture department office",
+        "Start a small nursery"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "Krishi Vigyan Kendra (KVK)"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Plant Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Nursery Management",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Nursery Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6114",
+      "title": "Organic and natural farmers",
+      "description": "Farm using natural inputs and sell certified or direct-to-customer produce.",
+      "skills": [
+        "organic-farming",
+        "farming",
+        "irrigation-water"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Natural farming training"
+      ],
+      "localOpportunities": [
+        "AP Natural Farming programme",
+        "Farmer producer organisations",
+        "Organic markets"
+      ],
+      "nextSteps": [
+        "Join a natural farming training programme",
+        "Link with an FPO"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Krishi Vigyan Kendra (KVK)",
+          "Natural farming institutes"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Soil & Compost Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Natural Pest Control",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Field Practice with FPO",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "6129",
+      "title": "Apiculturists (beekeepers)",
+      "description": "Maintain beehives and sell honey and wax products.",
+      "skills": [
+        "beekeeping",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "KVIC beekeeping training"
+      ],
+      "localOpportunities": [
+        "Honey cooperatives",
+        "Farm pollination services"
+      ],
+      "nextSteps": [
+        "Contact KVIC or a KVK for training",
+        "Start with a few hives"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "Krishi Vigyan Kendra (KVK)",
+          "KVIC"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Bee Biology & Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Hive Management",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Honey Marketing",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "7318",
+      "title": "Handicraft and handloom workers",
+      "description": "Make and sell handloom, pottery, bamboo, and craft products.",
+      "skills": [
+        "handicrafts",
+        "drawing-design",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Handloom / craft training"
+      ],
+      "localOpportunities": [
+        "Handicraft cooperatives",
+        "Lepakshi emporiums",
+        "Online craft marketplaces"
+      ],
+      "nextSteps": [
+        "Join a craft cooperative",
+        "List products on an online marketplace"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Handloom Training Centre",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Craft Techniques",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Product Design & Finishing",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Market Linkage",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5141",
+      "title": "Hairdressers and beauticians",
+      "description": "Provide hair, skin, mehndi, and bridal makeup services.",
+      "skills": [
+        "beauty-wellness",
+        "customer-service",
+        "small-business"
+      ],
+      "qualifications": [
+        "Class 8 pass",
+        "Beauty therapist certificate"
+      ],
+      "localOpportunities": [
+        "Salons and parlours",
+        "Bridal makeup",
+        "Home-based services"
+      ],
+      "nextSteps": [
+        "Take a beauty therapist course",
+        "Assist at a salon"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "JSS",
+          "PMKVY Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Hygiene & Skin Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Hair, Skin & Makeup",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Salon Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "2644",
+      "title": "Translators and interpreters",
+      "description": "Translate and interpret between local and other languages.",
+      "skills": [
+        "tutoring-languages",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 12 pass",
+        "Language proficiency"
+      ],
+      "localOpportunities": [
+        "Government offices and hospitals",
+        "Tourism",
+        "Online translation work"
+      ],
+      "nextSteps": [
+        "Practise with simple translation tasks",
+        "Build a portfolio"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "Open schools",
+          "Language institutes"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Language Skills",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Translation Practice",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Freelance Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "4132",
+      "title": "Data entry clerks",
+      "description": "Enter, check, and organise records in computers and spreadsheets.",
+      "skills": [
+        "data-entry",
+        "computer-basics"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "Basic computer certificate"
+      ],
+      "localOpportunities": [
+        "CSC / Mee Seva centres",
+        "Offices and colleges",
+        "Online freelance work"
+      ],
+      "nextSteps": [
+        "Take a basic computer course",
+        "Practise typing daily"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "CSC Academy",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Computer Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Typing & Spreadsheets",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Data Entry Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "2514",
+      "title": "Web and app developers",
+      "description": "Build websites and mobile apps for businesses.",
+      "skills": [
+        "mobile-apps-web",
+        "computer-basics",
+        "troubleshooting"
+      ],
+      "qualifications": [
+        "Class 12 pass",
+        "Basic coding certificate"
+      ],
+      "localOpportunities": [
+        "IT companies",
+        "Freelance projects",
+        "Local business websites"
+      ],
+      "nextSteps": [
+        "Take a free coding course on SWAYAM",
+        "Build a simple website"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "6–12 months",
+        "institutions": [
+          "SWAYAM",
+          "NIELIT",
+          "Polytechnic"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Coding Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Build a Website",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Internship / Freelance Project",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "4212",
+      "title": "Bank, payments and CSC assistants",
+      "description": "Help people with UPI, bank services, and digital government services.",
+      "skills": [
+        "digital-payments",
+        "financial-literacy",
+        "customer-service"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "Business Correspondent training"
+      ],
+      "localOpportunities": [
+        "Bank Mitra / CSC centres",
+        "Fintech agents"
+      ],
+      "nextSteps": [
+        "Take Business Correspondent training",
+        "Open a CSC"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "CSC Academy",
+          "Banking institutes"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Digital Payments Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Banking & Scheme Services",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Bank Mitra Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "2431",
+      "title": "Marketing and social media assistants",
+      "description": "Promote products and shops using WhatsApp, posters, and social media.",
+      "skills": [
+        "social-media-marketing",
+        "communication",
+        "drawing-design"
+      ],
+      "qualifications": [
+        "Class 12 pass"
+      ],
+      "localOpportunities": [
+        "Local shops",
+        "Startups",
+        "Freelance work"
+      ],
+      "nextSteps": [
+        "Create a page for a local business",
+        "Take a digital marketing course"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "SWAYAM",
+          "NSDC"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Marketing Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Social Media Practice",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Client Project",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3431",
+      "title": "Photographers and video editors",
+      "description": "Shoot events and edit photos and short videos.",
+      "skills": [
+        "photo-video",
+        "computer-basics"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "Photography certificate"
+      ],
+      "localOpportunities": [
+        "Event studios",
+        "Wedding photography",
+        "YouTube and reels freelancing"
+      ],
+      "nextSteps": [
+        "Take a photography course",
+        "Build a portfolio"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "JSS",
+          "PMKVY Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Camera Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Editing Practice",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Studio Assistantship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3435",
+      "title": "Performing artists and event hosts",
+      "description": "Perform music and dance or host cultural events.",
+      "skills": [
+        "music-performing",
+        "communication"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Training from a guru or institute"
+      ],
+      "localOpportunities": [
+        "Cultural programmes",
+        "Temple and festival events",
+        "Schools"
+      ],
+      "nextSteps": [
+        "Join a local cultural group",
+        "Apply to cultural schemes"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "6–12 months",
+        "institutions": [
+          "Cultural academies",
+          "Local gurus"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Foundations of the Art",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Performance Practice",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Stage Experience",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3423",
+      "title": "Sports and fitness instructors",
+      "description": "Coach sports, yoga, and fitness for children and adults.",
+      "skills": [
+        "sports-fitness",
+        "teaching",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 12 pass",
+        "Coaching or yoga certificate"
+      ],
+      "localOpportunities": [
+        "Sports academies",
+        "Schools",
+        "Yoga centres",
+        "Gyms"
+      ],
+      "nextSteps": [
+        "Take a sports or yoga instructor course",
+        "Coach children locally"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "SAI / state sports bodies",
+          "NSDC"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Fitness & Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Coaching Methods",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Practice Coaching",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3253",
+      "title": "Community health workers",
+      "description": "Support health outreach, nutrition, and hygiene in villages.",
+      "skills": [
+        "health-assistance",
+        "caregiving",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "ASHA / community health training"
+      ],
+      "localOpportunities": [
+        "ASHA and anganwadi programmes",
+        "NGO health projects"
+      ],
+      "nextSteps": [
+        "Contact the nearest PHC",
+        "Apply for ASHA or health worker training"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–6 months",
+        "institutions": [
+          "PHC / District health office",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Health & Hygiene Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Community Outreach",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Field Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "3213",
+      "title": "Pharmacy assistants",
+      "description": "Help dispense medicines and manage stock at a medical shop.",
+      "skills": [
+        "pharmacy-assistance",
+        "customer-service",
+        "bookkeeping"
+      ],
+      "qualifications": [
+        "Class 12 pass",
+        "Pharmacy assistant certificate"
+      ],
+      "localOpportunities": [
+        "Medical shops",
+        "Hospitals"
+      ],
+      "nextSteps": [
+        "Take a pharmacy assistant course",
+        "Work at a medical shop"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "3–6 months",
+        "institutions": [
+          "PMKVY Skill Centre",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Medicine Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Dispensing & Records",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Pharmacy Apprenticeship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5321",
+      "title": "Home-based and disability care aides",
+      "description": "Support elderly or differently-abled people at home.",
+      "skills": [
+        "elder-disability-care",
+        "caregiving",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 8–10 pass",
+        "Home health aide certificate"
+      ],
+      "localOpportunities": [
+        "Home care agencies",
+        "Hospitals",
+        "Private family care"
+      ],
+      "nextSteps": [
+        "Take a home health aide course",
+        "Register with a care agency"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "PMKVY Skill Centre",
+          "Healthcare Sector Skill Council"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Care Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Patient Support",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Care Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5414",
+      "title": "Security guards",
+      "description": "Guard premises and respond to safety needs.",
+      "skills": [
+        "security-services",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 8–10 pass",
+        "PSARA-approved guard training"
+      ],
+      "localOpportunities": [
+        "Security agencies",
+        "Offices and apartments"
+      ],
+      "nextSteps": [
+        "Join a PSARA-approved guard training",
+        "Apply to a security agency"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–2 months",
+        "institutions": [
+          "Security Sector Skill Council"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Security Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Fire & Safety",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Agency Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5151",
+      "title": "Housekeeping and hospitality staff",
+      "description": "Clean, serve, and look after guests in hotels and guest houses.",
+      "skills": [
+        "housekeeping-hospitality",
+        "customer-service"
+      ],
+      "qualifications": [
+        "Class 10 pass",
+        "Hospitality certificate"
+      ],
+      "localOpportunities": [
+        "Hotels",
+        "Resorts",
+        "Guest houses"
+      ],
+      "nextSteps": [
+        "Take a hospitality course",
+        "Apply as a trainee"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–6 months",
+        "institutions": [
+          "Hotel Management Institutes",
+          "PMKVY Skill Centre"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Hospitality Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Housekeeping & Service",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Hotel Internship",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "5113",
+      "title": "Tour guides",
+      "description": "Guide visitors around local heritage sites, beaches, and temples.",
+      "skills": [
+        "tourism-guiding",
+        "communication",
+        "tutoring-languages"
+      ],
+      "qualifications": [
+        "Class 12 pass",
+        "Regional guide certificate"
+      ],
+      "localOpportunities": [
+        "AP Tourism",
+        "Heritage sites",
+        "Homestay hosts"
+      ],
+      "nextSteps": [
+        "Apply for an approved tourist guide course",
+        "Practise local storytelling"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–6 months",
+        "institutions": [
+          "Tourism department",
+          "IITTM"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Local History",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Guiding Skills",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Guiding Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "4323",
+      "title": "Delivery and logistics workers",
+      "description": "Deliver parcels and manage stock movement.",
+      "skills": [
+        "delivery-logistics",
+        "driving",
+        "customer-service"
+      ],
+      "qualifications": [
+        "Class 8–10 pass",
+        "Two-wheeler licence"
+      ],
+      "localOpportunities": [
+        "E-commerce delivery partners",
+        "Courier companies",
+        "Local logistics"
+      ],
+      "nextSteps": [
+        "Get a valid licence",
+        "Join a delivery partner"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–2 months",
+        "institutions": [
+          "Logistics Skill Council"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Road Safety",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Route & Stock Handling",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Delivery Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "1344",
+      "title": "Community group leaders",
+      "description": "Lead self-help groups, committees, and village initiatives.",
+      "skills": [
+        "community-leadership",
+        "communication",
+        "financial-literacy"
+      ],
+      "qualifications": [
+        "No formal qualification"
+      ],
+      "localOpportunities": [
+        "SHG federations (DWCRA/Velugu)",
+        "NGOs",
+        "Panchayat committees"
+      ],
+      "nextSteps": [
+        "Join a self-help group",
+        "Attend leadership training"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–6 months",
+        "institutions": [
+          "NIRD",
+          "NGO partners"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Group Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Leadership & Communication",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "SHG Field Experience",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "4312",
+      "title": "Micro-finance and savings group assistants",
+      "description": "Manage savings group accounts and help people with loans and schemes.",
+      "skills": [
+        "financial-literacy",
+        "bookkeeping",
+        "communication"
+      ],
+      "qualifications": [
+        "Class 10 pass"
+      ],
+      "localOpportunities": [
+        "Microfinance institutions",
+        "SHG federations",
+        "Banks"
+      ],
+      "nextSteps": [
+        "Apply to an SHG federation",
+        "Learn basic accounts"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "2–4 months",
+        "institutions": [
+          "Banking institutes",
+          "JSS"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Savings & Loans Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Accounts & Records",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Field Placement",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    },
+    {
+      "code": "9611",
+      "title": "Recycling and waste workers",
+      "description": "Collect, sort, and compost waste and sell recyclables.",
+      "skills": [
+        "recycling-waste",
+        "small-business"
+      ],
+      "qualifications": [
+        "No formal qualification",
+        "Municipal sanitation training"
+      ],
+      "localOpportunities": [
+        "Municipal waste programmes",
+        "Scrap businesses",
+        "Compost units"
+      ],
+      "nextSteps": [
+        "Contact the municipal sanitation office",
+        "Start a small collection service"
+      ],
+      "learningPathway": {
+        "estimatedDuration": "1–3 months",
+        "institutions": [
+          "Municipality",
+          "Green skills programmes"
+        ],
+        "stages": [
+          {
+            "stage": "Stage 1 · Foundation",
+            "title": "Waste Basics",
+            "platform": "DIKSHA (Planned Integration)",
+            "duration": "3 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 2 · Hands-on",
+            "title": "Sorting & Composting",
+            "platform": "Skill India Digital (Planned Integration)",
+            "duration": "8 weeks",
+            "type": "Sample course"
+          },
+          {
+            "stage": "Stage 3 · Work Readiness",
+            "title": "Collection Practice",
+            "platform": "NAPS / District Hub",
+            "duration": "12 weeks",
+            "type": "Apprenticeship"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee"><title>Dhaari V3 — Learning to Livelihood</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<!-- Welcome, Language Selection & Authentication Gate -->
+<div class="auth-gate" id="authGate">
+  <div class="auth-card">
+    <div class="auth-brand">
+      <span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 25.8 18 8l10 17.8M12 19h12M13 25h10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="8" r="2" fill="currentColor"/></svg></span>
+      <div><strong>dhaari<span class="brand-dot">.</span></strong><small id="authBrandTag">PATHWAYS THAT HOLD</small></div>
+    </div>
+
+    <!-- Step A: Language Selection -->
+    <div id="authLangStep" class="auth-lang-panel">
+      <h1 id="authWelcomeTitle">Welcome to Dhaari</h1>
+      <p id="authWelcomeSub">Discover your hidden skills, explore careers, and find scholarships in your own language.</p>
+      <div class="geo-row">
+        <button type="button" class="outline-button" id="detectLocationBtn">⌖ <span id="detectLocationLabel">Suggest language from my location</span></button>
+        <small id="geoStatus" class="geo-hint">Location is optional. You are always in control of your language.</small>
+      </div>
+      <label class="eyebrow" id="chooseLangLabel">CHOOSE YOUR PREFERRED LANGUAGE</label>
+      <div class="lang-grid" id="langGrid"></div>
+      <button type="button" class="primary-button" id="getStartedBtn">Continue →</button>
+    </div>
+
+    <!-- Step B: Login / Register / Recover -->
+    <div id="authExperience" hidden>
+    <button type="button" class="text-link" id="changeLanguageBtn">← Change language</button>
+    <button type="button" class="text-link" id="adminLoginBtn">Administrator sign in</button>
+    <button type="button" class="text-link" id="adminLoginBackBtn" hidden>← Back to regular sign in</button>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-auth-tab="login" id="tabLogin">Sign in</button>
+      <button type="button" class="auth-tab" data-auth-tab="register" id="tabRegister">Create account</button>
+      <button type="button" class="auth-tab" data-auth-tab="recover" id="tabRecover">Recover account</button>
+    </div>
+
+    <div class="demo-notice-box" id="authDemoBanner">
+      <strong>Demo Mode:</strong> <span id="authDemoText">No real SMS or email provider is configured. Verification codes appear on screen for testing.</span>
+    </div>
+
+    <div class="admin-login-notice" id="adminLoginNotice" hidden>Restricted administrator sign-in. Sessions expire after two hours. Administrator accounts are provisioned by the platform owner.</div>
+
+    <div class="channel-toggle">
+      <button type="button" class="channel-btn active" data-channel="mobile" id="chanMobile">Mobile number</button>
+      <button type="button" class="channel-btn" data-channel="email" id="chanEmail">Email address</button>
+    </div>
+
+    <form id="authForm" class="auth-form">
+      <div id="authRoleWrap" hidden><label><span data-i18n="accountType">Account type</span><select id="authRole"><option value="student" data-i18n="roleStudent">Student</option><option value="faculty" data-i18n="roleFaculty">Faculty / educator</option><option value="ngo" data-i18n="roleNGO">NGO</option><option value="employer" data-i18n="roleEmployer">Employer</option><option value="school" data-i18n="roleSchool">School / institution</option></select></label></div>
+      <div id="authOrgWrap" hidden><label><span data-i18n="organisationName">Organisation or institution name</span><input id="authOrgName" maxlength="80" autocomplete="organization"></label></div>
+      <div id="authNameWrap" hidden>
+        <label><span data-i18n="fullName">Full name</span><input id="authName" placeholder="e.g. Lakshmi Devi" autocomplete="name"></label>
+      </div>
+      <label id="authIdentifierLabel">Mobile number (10 digits)<input id="authIdentifier" placeholder="e.g. 9876543210" required></label>
+      <div id="authPasswordWrap">
+        <label><span data-i18n="password">Password</span><input id="authPassword" type="password" placeholder="Minimum 8 characters" autocomplete="current-password"></label>
+        <button type="button" class="text-link" id="togglePasswordBtn" aria-pressed="false">Show password</button>
+      </div>
+      <div id="authOtpWrap" hidden>
+        <label>Verification code (OTP)<input id="authOtpCode" placeholder="Enter 6-digit code" maxlength="6"></label>
+        <div class="otp-actions">
+          <button type="button" class="text-link" id="resendCodeBtn">Resend code</button>
+          <span id="demoCodeDisplay" class="demo-code-pill" hidden></span>
+        </div>
+      </div>
+      <div id="authErrorBox" class="auth-error" hidden></div>
+      <button type="submit" class="primary-button auth-submit" id="authSubmitBtn">Sign in →</button>
+      <button type="button" class="outline-button auth-otp-toggle" id="authOtpLoginBtn">Sign in with OTP instead</button>
+    </form>
+
+    <div class="demo-quick-row">
+      <span id="demoQuickLabel">Quick demo sign-in:</span>
+      <button type="button" class="mini-chip" id="demoStudentBtn">Student (Lakshmi)</button>
+      <button type="button" class="mini-chip" id="demoTeacherBtn">Facilitator (R. Madhavi)</button>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main Application Shell -->
+<div class="app-shell" id="appShell" hidden>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="Dhaari home"><span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 25.8 18 8l10 17.8M12 19h12M13 25h10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="8" r="2" fill="currentColor"/></svg></span><span>dhaari<span class="brand-dot">.</span><small id="sideBrandTag">PATHWAYS THAT HOLD</small></span></a>
+    <div class="workspace-label">YOUR SPACE</div>
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active student-nav" data-view="home"><span class="nav-icon">⌂</span><span data-i18n="navHome">My pathway</span></button>
+      <button class="nav-item student-nav" data-view="discover"><span class="nav-icon">♫</span><span data-i18n="navDiscover">Skill discovery</span></button>
+      <button class="nav-item student-nav" data-view="skills"><span class="nav-icon">❖</span><span>Skills library</span></button>
+      <button class="nav-item student-nav" data-view="careers"><span class="nav-icon">✦</span><span data-i18n="navCareers">Careers &amp; learning</span></button>
+      <button class="nav-item student-nav" data-view="opportunities"><span class="nav-icon">✳</span><span data-i18n="navOpps">Opportunities</span><span class="nav-count" id="navMatchCount">0</span></button>
+      <button class="nav-item student-nav" data-view="tracker"><span class="nav-icon">☑</span><span data-i18n="navTracker">My applications</span><span class="nav-count" id="navAppCount">0</span></button>
+      <button class="nav-item student-nav" data-view="ledger"><span class="nav-icon">▤</span><span data-i18n="navLedger">Trust ledger</span></button>
+      <button class="nav-item" data-view="verification" id="navVerification" hidden><span class="nav-icon">◈</span><span>Identity verification</span></button>
+      <button class="nav-item" data-view="mentorship" id="navMentorship" hidden><span class="nav-icon">♡</span><span data-i18n="navMentorship">Mentorship</span></button>
+      <button class="nav-item" data-view="learning" id="navLearning" hidden><span class="nav-icon">▶</span><span data-i18n="navLearning">Free learning</span></button>
+      <button class="nav-item" data-view="facilitator" id="navFacilitator" hidden><span class="nav-icon">♧</span><span data-i18n="navFacilitator">Facilitator view</span></button>
+      <button class="nav-item" data-view="workspace" id="navWorkspace" hidden><span class="nav-icon">▣</span><span id="workspaceNavLabel">Organisation workspace</span></button>
+      <button class="nav-item" data-view="admin" id="navAdmin" hidden><span class="nav-icon">⚙</span><span data-i18n="navAdmin">Admin workspace</span></button>
+      <button class="nav-item" data-view="billing" id="navBilling" hidden><span class="nav-icon">₹</span><span data-i18n="navBilling">Organisation billing</span></button>
+      <button class="nav-item" data-view="revenue" id="navRevenue" hidden><span class="nav-icon">▥</span><span data-i18n="navRevenue">Revenue admin</span></button>
+    </nav>
+    <div class="sidebar-spacer"></div>
+    <div class="trust-mini"><div class="trust-icon">✓</div><div><strong>Your data stays yours</strong><p>Only verified proofs are shared.</p></div><button class="info-button" id="privacyInfoBtn" title="Privacy details">i</button></div>
+    <button class="profile-switch" id="profileSwitch" data-view="profile"><span class="avatar small-avatar" id="sideAvatar">LD</span><span class="profile-switch-text"><strong id="sideName">Lakshmi Devi</strong><small id="sideMeta">Student</small></span><span class="chevron">⌄</span></button>
+    <button class="logout-btn" id="logoutBtn">↩ <span data-i18n="logout">Sign out</span></button>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+      <div class="crumb"><span id="crumbState">Andhra Pradesh</span> <span>/</span> <b id="crumbTitle">My pathway</b></div>
+      <div class="top-actions">
+        <div class="sync-pill"><i></i> Offline-ready</div>
+        <div class="language-picker">
+          <span>◉</span>
+          <select id="languageSelect" aria-label="Choose language"></select>
+        </div>
+      </div>
+    </header>
+    <div id="toast" class="toast" role="status"></div>
+
+    <!-- VIEW: ONBOARDING -->
+    <section class="view" id="view-onboarding">
+      <div class="page-intro">
+        <div class="eyebrow muted">STUDENT ONBOARDING · STEP <span id="obStepNum">1</span> OF 4</div>
+        <h1 id="obTitle">Tell us a little about yourself</h1>
+        <p id="obSub">Small steps so we can match you to the right careers and scholarships.</p>
+        <div class="ob-progress-track"><div class="ob-progress-fill" id="obProgressFill" style="width:25%"></div></div>
+      </div>
+      <form class="card edit-form ob-card" id="onboardingForm">
+        <div class="ob-step" data-step="1">
+          <h3>Step 1 · Basic details</h3>
+          <div class="form-grid">
+            <label>Preferred name<input name="name" required></label>
+            <label>Date of birth<input name="dob" type="date"></label>
+            <label>Age (years)<input name="age" type="number" min="10" max="35" required></label>
+            <label>Gender (optional)<select name="gender"><option value="Prefer not to say">Prefer not to say</option><option value="Female">Female</option><option value="Male">Male</option></select></label>
+          </div>
+        </div>
+        <div class="ob-step" data-step="2" hidden>
+          <h3>Step 2 · Where you live &amp; language</h3>
+          <div class="form-grid">
+            <label>State<input name="state" placeholder="e.g. Andhra Pradesh" required></label>
+            <label>District<input name="district" placeholder="e.g. Guntur" required></label>
+            <label>Village or town<input name="village" placeholder="e.g. Pedakakani"></label>
+            <label>Preferred language<select name="language" id="obLanguage"></select></label>
+          </div>
+        </div>
+        <div class="ob-step" data-step="3" hidden>
+          <h3>Step 3 · Education details</h3>
+          <div class="form-grid">
+            <label>Current education level<select name="educationLevel"><option value="Class 8">Class 8</option><option value="Class 9">Class 9</option><option value="Class 10">Class 10</option><option value="Class 11 / Inter">Class 11 / Inter</option><option value="Class 12 / Inter">Class 12 / Inter</option><option value="ITI / Vocational">ITI / Vocational</option><option value="Diploma / College">Diploma / College</option></select></label>
+            <label>Highest class completed (1–16)<input name="classLevel" type="number" min="1" max="16" required></label>
+            <label>School or institution<input name="school" placeholder="e.g. ZPHS Pedakakani"></label>
+            <label>Recent marks (%)<input name="marks" type="number" min="0" max="100"></label>
+          </div>
+        </div>
+        <div class="ob-step" data-step="4" hidden>
+          <h3>Step 4 · Eligibility &amp; privacy consent</h3>
+          <div class="form-grid">
+            <label>Family income range<select name="incomeRange"><option value="Below ₹1,00,000">Below ₹1,00,000</option><option value="₹1,00,000 – ₹2,50,000">₹1,00,000 – ₹2,50,000</option><option value="₹2,50,000 – ₹5,00,000">₹2,50,000 – ₹5,00,000</option><option value="Above ₹5,00,000">Above ₹5,00,000</option></select></label>
+            <label>Approximate annual family income (₹)<input name="annualIncome" type="number" min="0" step="10000" placeholder="e.g. 120000"></label>
+            <label>Category (optional, for scheme matching)<select name="category"><option value="Prefer not to say">Prefer not to say</option><option value="General">General</option><option value="OBC">OBC</option><option value="SC">SC</option><option value="ST">ST</option><option value="EWS">EWS</option></select></label>
+          </div>
+          <div class="consent-row"><input type="checkbox" id="obConsentData" checked><label for="obConsentData">I agree to save my profile on Dhaari for career and scholarship matching. I can update or withdraw anytime.</label></div>
+          <div class="consent-row"><input type="checkbox" id="obConsentGuardian"><label for="obConsentGuardian">If under 18: my parent, guardian, or school teacher knows I am creating this profile.</label></div>
+        </div>
+        <div class="form-actions ob-actions">
+          <button type="button" class="outline-button" id="obSaveLaterBtn">Save &amp; continue later</button>
+          <button type="button" class="outline-button" id="obPrevBtn" hidden>← Back</button>
+          <button type="button" class="primary-button" id="obNextBtn">Next step →</button>
+          <button type="submit" class="primary-button" id="obFinishBtn" hidden>Finish &amp; discover skills →</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- VIEW: HOME / STUDENT DASHBOARD -->
+    <section class="view active" id="view-home">
+      <div class="welcome-row">
+        <div>
+          <div class="eyebrow"><span class="sun-icon">✳</span> <span id="todayLabel"></span> <span class="eyebrow-divider">·</span> <span id="placeLabel">GUNTUR, AP</span></div>
+          <h1><span id="heroLine1">Your next step is</span><br><em id="heroLine2">closer than you think.</em></h1>
+          <p class="welcome-copy" id="heroSub">A little progress today can open a whole new path tomorrow.</p>
+        </div>
+        <button class="voice-card" data-view="discover">
+          <span class="voice-wave"><i></i><i></i><i></i><i></i><i></i></span>
+          <span><strong id="talkToDhaariBtn">Talk to Dhaari</strong><small id="talkSubBtn">Describe what you are good at</small></span>
+          <span class="voice-arrow">↗</span>
+        </button>
+      </div>
+
+      <div class="next-action-banner" id="nextActionBanner"></div>
+
+      <div class="journey-strip">
+        <div class="journey-label"><span class="journey-icon">✦</span><span><b>Your journey</b><small>One step at a time</small></span></div>
+        <div class="journey-line" id="journeySteps"></div>
+        <button class="journey-more" data-view="onboarding">Update onboarding <span>→</span></button>
+      </div>
+
+      <div class="section-heading"><div><div class="eyebrow muted">A PATH THAT FITS YOU</div><h2>Eligible &amp; upcoming opportunities</h2></div><button class="text-link" data-view="opportunities">See all opportunities <span>→</span></button></div>
+      <div class="opportunity-grid" id="homeOpportunities"></div>
+
+      <div class="section-heading careers-heading"><div><div class="eyebrow muted">CAREERS THAT USE YOUR SKILLS</div><h2>Recommended &amp; saved careers</h2></div><button class="text-link" data-view="careers">Explore careers &amp; learning <span>→</span></button></div>
+      <div class="career-grid" id="careerList"></div>
+
+      <div class="bottom-grid">
+        <article class="profile-card card">
+          <div class="card-heading"><div><span class="eyebrow muted">YOUR IDENTIFIED SKILLS</span><h3>Things you're already good at.</h3></div><button class="round-link" data-view="discover" aria-label="Discover skills">↗</button></div>
+          <p class="card-intro">Everyday skills can be the start of something bigger.</p>
+          <div class="skill-tags" id="skillTags"></div>
+          <div class="profile-footer"><span class="complete-dot"></span><span>Profile <b id="profileCompleteness">–</b> complete</span><button data-view="profile" class="text-link">Edit profile →</button></div>
+        </article>
+        <article class="impact-card">
+          <div class="impact-orb orb-one"></div><div class="impact-orb orb-two"></div>
+          <div class="impact-top"><span>YOUR APPLICATION &amp; RADAR SUMMARY</span><span class="radar-pulse"></span></div>
+          <div class="impact-amount" id="radarAmount">₹0</div>
+          <div class="impact-label">in support you currently qualify for</div>
+          <p id="dashboardTrackerSummary">Track your saved schemes and upcoming deadlines in one place.</p>
+          <button class="impact-button" data-view="tracker">Open my applications <span>→</span></button>
+          <div class="impact-foot" id="nextDeadlineFoot">◷ Deadlines tracked</div>
+        </article>
+      </div>
+      <div class="bottom-note"><span class="note-icon">⌁</span><span><b>Built on trust, not guesswork.</b> Eligibility is checked against clear rules. Your personal details never go on the shared ledger.</span><button data-view="ledger">How it works <span>→</span></button></div>
+    </section>
+
+    <!-- VIEW: SKILL DISCOVERY -->
+    <section class="view" id="view-discover">
+      <div class="page-intro">
+        <div class="eyebrow muted">AI-ASSISTED MULTILINGUAL SKILL DISCOVERY</div>
+        <h1>Tell us what you<br><em>do every day.</em></h1>
+        <p id="skillIntroText">Tell us about your everyday work, hobbies, or what people ask you for help with.</p>
+      </div>
+      <div class="demo-notice-box" id="skillDemoNotice"></div>
+
+      <div class="discover-grid">
+        <div class="card discover-input-card">
+          <div class="card-heading"><div><span class="eyebrow muted">OPTION A · VOICE OR OPTION B · TEXT</span><h3>Share in your own words</h3></div></div>
+          <div class="voice-box">
+            <button type="button" class="mic-big-btn" id="discoverMicBtn">🎙 <span id="micBtnLabel">Tap microphone &amp; speak</span></button>
+            <small id="micStatusNote">Supports Indian languages in Chrome/Edge. You can review and edit the text below.</small>
+          </div>
+          <label class="full-label">Your description (in any selected language or English)
+            <textarea id="discoverText" rows="4" placeholder="Example: I help my uncle keep daily shop accounts and I fix mobile chargers and fans at home."></textarea>
+          </label>
+          <div class="guided-prompts">
+            <span class="eyebrow muted">NEED IDEAS? TAP A QUESTION TO ANSWER:</span>
+            <div class="prompt-chips" id="guidedPrompts"></div>
+          </div>
+          <div class="followup-grid">
+            <label>How often do you do this?<select id="fuFrequency"><option value="">Select frequency (optional)</option><option value="every day">Every day</option><option value="few times a week">A few times a week</option><option value="once in a while">Once in a while</option></select></label>
+            <label>Who have you helped?<select id="fuExperience"><option value="">Select experience (optional)</option><option value="for neighbours and customers">Neighbours or customers</option><option value="for my family">My family at home</option><option value="practised on my own">Practised on my own</option></select></label>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="primary-button" id="analyzeSkillsBtn">Find my skills →</button>
+          </div>
+        </div>
+
+        <div class="card discover-results-card">
+          <div class="card-heading"><div><span class="eyebrow muted">STRUCTURED SKILL EXTRACTION</span><h3>Review &amp; confirm your skills</h3></div></div>
+          <p class="card-intro">We never assume an activity is a professional skill without your confirmation. Adjust or remove any item below.</p>
+          <div id="skillCandidatesList" class="candidates-list"></div>
+          <div id="followUpQuestionsBox" class="followup-box" hidden></div>
+          <div class="form-actions">
+            <button type="button" class="primary-button" id="confirmSkillsBtn" hidden>Confirm &amp; save skills →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: SKILLS LIBRARY -->
+    <section class="view" id="view-skills">
+      <div class="page-intro">
+        <div class="eyebrow muted">SKILLS LIBRARY</div>
+        <h1>Every skill<br><em>you could build on.</em></h1>
+        <p><b id="skillsTotal">0</b> skills across everyday work. Tap a skill to see careers that use it, and use Skill discovery to add the ones you already have.</p>
+      </div>
+      <div class="skills-toolbar">
+        <input type="search" id="skillsSearch" placeholder="Search skills (e.g. plumbing, cooking, solar)" aria-label="Search skills">
+        <div class="filter-tabs" id="skillsCats"></div>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- VIEW: CAREERS & LEARNING PATHWAYS -->
+    <section class="view" id="view-careers">
+      <div class="page-intro">
+        <div class="eyebrow muted">NCO-2015 SKILL-OCCUPATION GRAPH</div>
+        <h1>Careers &amp; learning<br><em>roadmaps for you.</em></h1>
+        <p>Explore multiple paths matched to your skills, save the ones you like, and follow a step-by-step learning plan.</p>
+      </div>
+      <div class="career-detail-grid" id="careersExploreGrid"></div>
+      <div id="learningRoadmapPanel" class="card roadmap-panel" hidden></div>
+    </section>
+
+    <!-- VIEW: OPPORTUNITIES -->
+    <section class="view" id="view-opportunities">
+      <div class="page-intro">
+        <div class="eyebrow muted">DETERMINISTIC ELIGIBILITY ENGINE</div>
+        <h1>Good things are<br><em>within reach.</em></h1>
+        <p>Opportunities are checked rule-by-rule against your profile, clearly separating eligible, potentially eligible, and not eligible.</p>
+        <div class="matches-summary"><span class="match-spark">✳</span><b id="matchSummary">0 opportunities match</b><span class="summary-separator">·</span><span id="matchValue">Up to ₹0 in support</span></div>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab selected" data-filter="all">All <span id="allCount">0</span></button>
+          <button class="filter-tab" data-filter="eligible">Eligible <span id="eligibleCount">0</span></button>
+          <button class="filter-tab" data-filter="potential">Potentially eligible <span id="potentialCount">0</span></button>
+          <button class="filter-tab" data-filter="claimed">Entitlements <span id="claimedCount">0</span></button>
+        </div>
+        <div class="sort-label">Sort by <select id="sortSelect"><option value="deadline">Deadline</option><option value="amount">Amount</option></select></div>
+      </div>
+      <div class="opportunity-list" id="opportunityList"></div>
+      <div class="rules-note"><span>ⓘ</span><div><b>Demonstration data notice</b><p>Sample opportunities and eligibility rules are for demonstration only; they are not live government portals. Architecture is ready for future myScheme / NSP integrations.</p></div></div>
+    </section>
+
+    <!-- VIEW: APPLICATION TRACKER -->
+    <section class="view" id="view-tracker">
+      <div class="page-intro">
+        <div class="eyebrow muted">STUDENT APPLICATION TRACKER</div>
+        <h1>Track every<br><em>application step.</em></h1>
+        <p>Save opportunities, check off required documents, record submitted applications, and stay ahead of deadlines.</p>
+      </div>
+      <div id="trackerList" class="tracker-list"></div>
+    </section>
+
+    <!-- VIEW: TRUST LEDGER -->
+    <section class="view" id="view-ledger">
+      <div class="page-intro ledger-intro"><div class="eyebrow muted">DRUNIX-READY · PERMISSIONED TRUST LAYER</div><h1>Proof you can<br><em>carry with you.</em></h1><p>Every important step leaves a verifiable SHA-256 mark. Sensitive personal data stays off-chain.</p></div>
+      <div class="demo-notice-box"><strong>Local Trust Ledger Notice:</strong> This prototype runs a local SHA-256 hash-chained ledger mirroring the Go chaincode in <code>chaincode/dhaari/</code>. A live DRUNIX network is not deployed here.</div>
+      <div class="ledger-stats">
+        <div class="ledger-stat"><span>YOUR VERIFIED RECORDS</span><b id="ledgerVerified">0</b><small>Issued by trusted organisations</small></div>
+        <div class="ledger-stat"><span>ENTITLEMENTS STARTED</span><b id="ledgerEntitlements">0</b><small>Single-use and tamper-evident</small></div>
+        <div class="ledger-stat status-stat"><span>LEDGER INTEGRITY</span><b><i></i> <span id="chainStatus">Checking chain…</span></b><small><span id="chainDetail"></span></small></div>
+      </div>
+      <div class="ledger-main-grid">
+        <div class="card ledger-card"><div class="card-heading"><div><span class="eyebrow muted">YOUR ACTIVITY</span><h3>Trust ledger</h3></div><span class="private-badge">⌑ PRIVATE BY DESIGN</span></div><div class="ledger-table-wrap"><table><thead><tr><th>RECORD</th><th>DATE</th><th>STATUS</th><th></th></tr></thead><tbody id="ledgerRows"></tbody></table></div></div>
+        <aside class="verify-card"><div class="verify-symbol">✓</div><div class="eyebrow">INSTANT VERIFICATION</div><h3>Check a credential.</h3><p>Enter a record ID to verify that a certificate or entitlement is genuine and not revoked.</p><form id="verifyForm"><label for="verifyInput">CREDENTIAL OR ENTITLEMENT ID</label><div class="verify-input-wrap"><input id="verifyInput" placeholder="e.g. CRED-AP-0001" autocomplete="off"><button aria-label="Verify">→</button></div></form><div id="verifyResult" class="verify-result">Try a sample ID: <button type="button" id="sampleVerify">CRED-AP-0001</button></div><div class="verify-lock">⌑ <span>Only the proof is checked. Personal data is never exposed.</span></div></aside>
+      </div>
+      <div class="card entitlement-card"><div class="card-heading"><div><span class="eyebrow muted">MILESTONES</span><h3>Your entitlements</h3></div><span class="private-badge">TWO ORGANISATIONS MUST CONFIRM</span></div><p class="card-intro">Funds are released only after two different organisations confirm the milestone.</p><div id="entitlementList"></div></div>
+    </section>
+
+    <!-- VIEW: FACILITATOR -->
+    <section class="view" id="view-facilitator">
+      <div class="facilitator-head"><div><div class="eyebrow muted">FACILITATOR MODE · CLUSTER OVERVIEW</div><h1>One phone.<br><em>A hundred futures.</em></h1><p>Prioritise students who need help, review pathways, and track upcoming deadlines.</p></div><div class="teacher-chip"><span class="teacher-avatar">RM</span><span><b id="facTeacherName">R. Madhavi</b><small>School facilitator</small></span><span class="teacher-online"></span></div></div>
+      <div class="facilitator-stats">
+        <div class="fac-stat"><span>STUDENTS IN YOUR CARE</span><b id="facStudents">0</b><small>In your cluster</small></div>
+        <div class="fac-stat"><span>NEEDING ASSISTANCE</span><b id="facAssist">0</b><small>Ranked by priority</small></div>
+        <div class="fac-stat"><span>DEADLINES WITHIN 14 DAYS</span><b id="facDue">0</b><small>Students to check in</small></div>
+      </div>
+      <div class="facilitator-content">
+        <div class="card students-card">
+          <div class="card-heading"><div><span class="eyebrow muted">PRIORITISED STUDENT LIST</span><h3>Small steps, big futures.</h3></div><div class="student-actions"><button class="outline-button" id="downloadRoster">↓ Export roster</button><button class="primary-small" id="addStudent">+ Add student</button></div></div>
+          <div class="student-search"><span>⌕</span><input id="studentSearch" placeholder="Find a student by name or ID"><span class="student-total" id="studentTotal">0 students</span></div>
+          <div class="student-table" id="studentList"></div>
+        </div>
+        <aside class="facilitator-side">
+          <div class="deadline-card"><span class="eyebrow">COMING UP</span><div class="deadline-date"><b id="nextDay">–</b><span id="nextMonth"></span></div><h3 id="nextTitle">No upcoming deadlines</h3><p id="nextQualify"></p><button class="light-button" id="deadlineAction">Review students <span>→</span></button></div>
+          <div class="tip-card"><span class="tip-icon">✦</span><b>Priority guidance</b><p>Students with deadlines within 14 days, incomplete profiles, or zero discovered skills appear at the top.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW: PROFILE -->
+    <section class="view" id="view-profile">
+      <div class="page-intro"><div class="eyebrow muted">YOUR STORY · YOUR CHOICE</div><h1>Your profile &amp; privacy</h1><p>Keep your details up to date for accurate scholarship and career matching.</p></div>
+      <div class="profile-edit-layout">
+        <form class="card edit-form" id="profileForm">
+          <div class="form-section-heading"><span class="form-step">01</span><div><b>The basics</b><small>What helps us find the right opportunities.</small></div></div>
+          <div class="form-grid">
+            <label>Preferred name<input name="name" required></label>
+            <label>Age<input name="age" type="number" min="10" max="35" required></label>
+            <label>Gender<select name="gender"><option>Female</option><option>Male</option><option>Prefer not to say</option></select></label>
+            <label>State<input name="state" required></label>
+            <label>District<input name="district" required></label>
+            <label>Village / town<input name="village"></label>
+            <label>School / institution<input name="school"></label>
+            <label>Class completed<select name="classLevel"><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+            <label>Annual family income (₹)<input name="annualIncome" type="number" min="0" step="10000"></label>
+            <label>Category (optional)<select name="category"><option>OBC</option><option>General</option><option>SC</option><option>ST</option><option>EWS</option><option>Prefer not to say</option></select></label>
+            <label>Marks (%)<input name="marks" type="number" min="0" max="100"></label>
+          </div>
+          <div class="form-divider"></div>
+          <div class="form-section-heading"><span class="form-step">02</span><div><b>Skills &amp; interests</b><small>Use Skill Discovery for guided voice/text extraction.</small></div></div>
+          <label class="full-label">Skills, separated by commas<textarea name="skills" rows="3"></textarea></label>
+          <label class="full-label">Things you're curious about<textarea name="interests" rows="2"></textarea></label>
+          <div class="consent-row"><input type="checkbox" id="consentCheck" checked><label for="consentCheck">I agree to save my profile and record this consent. I can change my mind anytime.</label></div>
+          <div class="form-actions"><button type="button" class="outline-button" data-view="onboarding">Guided onboarding</button><button type="submit" class="primary-button">Save my profile →</button></div>
+        </form>
+        <aside class="profile-side">
+          <div class="voice-prompt"><span class="voice-prompt-icon">♫</span><div class="eyebrow">NO TYPING NEEDED</div><h3>Discover skills by voice.</h3><p>Share your daily activities in your language.</p><button data-view="discover" class="voice-profile-button"><span>●</span> Open Skill Discovery</button></div>
+          <div class="privacy-card"><span>⌑</span><div><b>Your details are private.</b><p>Only a secure proof—not your income, marks or category—is written to the shared ledger.</p></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-mentorship">
+      <div class="page-intro"><div class="eyebrow muted" data-i18n="mentorshipEyebrow">STUDENT CONSENT · VERIFIED FACULTY</div><h1><span data-i18n="mentorshipTitle">Mentorship &amp; guidance.</span></h1><p data-i18n="mentorshipIntro">Review requests, choose whether to accept, and see your current mentorships.</p></div>
+      <div class="card billing-table-card"><div class="card-heading"><div><span class="eyebrow muted">YOUR MENTORSHIPS</span><h3>Requests and assignments</h3></div></div><div id="mentorshipList"></div></div>
+      <div class="card billing-table-card" id="facultyMentorRequestCard" hidden><div class="card-heading"><div><span class="eyebrow muted">FACULTY ACTION</span><h3>Request mentorship</h3></div></div><form id="mentorshipRequestForm"><label>Student ID<input name="studentId" required placeholder="Student ID"></label><label>Reason or topic<input name="notes" maxlength="300"></label><button class="primary-button">Send request →</button></form></div>
+    </section>
+    <section class="view" id="view-learning">
+      <div class="page-intro"><div class="eyebrow muted" data-i18n="learningEyebrow">FREE LEARNING RESOURCES</div><h1 data-i18n="learningTitle">Learn at your own pace.</h1><p data-i18n="learningIntro">Published resources from verified educators. Optional paid courses will be shown separately when available.</p></div>
+      <div class="card billing-table-card"><div class="card-heading"><div><span class="eyebrow muted">PUBLISHED VIDEOS</span><h3>Learning library</h3></div><button class="outline-button" id="reloadLearningBtn">Refresh</button></div><div id="learningVideoList"></div></div>
+    </section>
+    <section class="view" id="view-workspace">
+      <div class="page-intro"><div class="eyebrow muted" id="workspaceEyebrow">VERIFIED PARTNER WORKSPACE</div><h1 id="workspaceTitle">Organisation<br><em>workspace.</em></h1><p id="workspaceIntro"></p></div>
+      <div id="workspaceStatus" class="billing-summary-grid"></div>
+      <div class="card billing-table-card" id="workspaceVerificationLink" hidden><h3>Identity verification</h3><p>Submit protected supporting documents and view review updates.</p><button class="outline-button" data-view="verification">Open verification →</button></div>
+      <div class="card billing-table-card" id="orgApiCard" hidden><div class="card-heading"><div><span class="eyebrow muted">ORGANISATION API</span><h3>Integration approval and credentials</h3></div></div><p>Production credentials require completed organisation verification and explicit administrator approval.</p><form id="orgApiRequestForm" class="form-grid"><label>Integration purpose<textarea name="purpose" minlength="20" maxlength="2000" required></textarea></label><label>Expected usage<textarea name="expectedUsage" minlength="10" maxlength="1000" required placeholder="Expected requests, users, peak volume"></textarea></label><label>Systems to connect<input name="systems" minlength="3" maxlength="1000" required placeholder="HRIS, grant-management system, etc."></label><label>Additional information<textarea name="additionalInfo" maxlength="2000"></textarea></label><fieldset><legend>Requested permissions</legend><label><input type="checkbox" name="scopes" value="read:opportunities" checked> Read opportunities</label><label><input type="checkbox" name="scopes" value="read:analytics"> Read aggregate analytics</label></fieldset><button class="primary-button">Submit API access request →</button></form><div class="card-heading"><h3>Your API access requests</h3><button type="button" class="outline-button" id="refreshOrgApiBtn">Refresh status</button></div><div id="orgApiRequests" aria-live="polite"></div><form id="orgApiForm" class="form-grid" hidden><label>Approved request<select name="approvalRequestId" required></select></label><label>Credential name<input name="name" maxlength="80" value="DHAARI Integration"></label><button class="primary-button">Generate approved API credential</button></form><div id="orgApiKeyResult" class="demo-notice-box" hidden></div><div id="orgApiClients"></div><details class="card api-docs"><summary>Developer API documentation</summary><div id="apiDocsContent"></div></details></div>
+      <div class="card billing-table-card" id="orgFeaturesUnavailable" hidden><h3>Programme and opportunity management</h3><p>Beneficiary/programme management for NGOs and job posting/candidate matching for employers are not connected to persistent APIs in this release. These functions are unavailable.</p></div>
+      <div class="card billing-table-card" id="facultyVideosCard" hidden><div class="card-heading"><div><span class="eyebrow muted">VERIFIED FACULTY</span><h3>Learning resource videos</h3></div></div><form id="videoUploadForm"><div class="form-grid"><label>Title<input name="title" required></label><label>Subject<input name="subject" required></label><label>Topic<input name="topic" required></label><label>Language<select name="language"><option>English</option><option>Telugu</option><option>Hindi</option><option>Tamil</option><option>Kannada</option><option>Marathi</option></select></label><label>Education level<input name="educationLevel" value="Class 10"></label><label>Video file (MP4/WebM/OGG, max 50 MB)<input name="video" type="file" accept="video/mp4,video/webm,video/ogg"></label></div><label>Description<textarea name="description" maxlength="500"></textarea></label><button class="primary-button">Upload for moderation →</button></form><div id="facultyVideosList"></div></div>
+      <div id="workspaceNotice" class="demo-notice-box"></div>
+    </section>
+    <section class="view" id="view-verification">
+      <div class="page-intro"><div class="eyebrow muted">PRIVATE DOCUMENT REVIEW</div><h1>Identity &amp;<br><em>organisation verification.</em></h1><p>Submitted files are encrypted at rest and visible only to authorised verification administrators. Government document IDs are never shown in full.</p></div>
+      <div id="verificationStatusList" class="billing-summary-grid"></div>
+      <div class="card billing-table-card" id="verificationSubmitCard"><div class="card-heading"><div><span class="eyebrow muted">PROTECTED SUBMISSION</span><h3>Submit or resubmit documents</h3></div></div><p>Accepted files: PDF, JPG, PNG. Maximum 10 MB per file. Income proof is optional unless requested for your programme.</p><form id="verificationSubmitForm" class="form-grid"><label>Identity document type<select name="identityDocType" required><option value="">Choose document type</option><option>Aadhaar</option><option>PAN</option><option>Voter ID</option><option>Passport</option><option>Other government ID</option></select></label><label>Government document ID<input name="governmentDocumentId" autocomplete="off" maxlength="100" required></label><label id="verificationRegistrationField" hidden>Organisation registration ID<input name="registrationNumber" maxlength="100"></label><label id="verificationRepresentativeField" hidden>Authorised representative full name<input name="representativeName" maxlength="100"></label><label id="verificationIdentityFileLabel">Identity document scan (PDF/JPG/PNG)<input name="identityFile" type="file" accept="application/pdf,image/jpeg,image/png" required></label><label id="verificationOrgFileLabel" hidden>Organisation registration certificate<input name="registrationFile" type="file" accept="application/pdf,image/jpeg,image/png"></label><label id="verificationQualificationFileLabel" hidden>Qualification certificate (PDF/JPG/PNG)<input name="qualificationFile" type="file" accept="application/pdf,image/jpeg,image/png"></label><label>Income proof (optional)<input name="incomeFile" type="file" accept="application/pdf,image/jpeg,image/png"></label><label class="consent-row"><input name="privacyConsent" type="checkbox" required><span>I consent to encrypted processing for identity verification. I understand I can request deletion; verification records are retained only for the configured retention period.</span></label><button class="primary-button">Submit securely for review →</button></form><div id="verificationFormNotice" role="status"></div></div>
+    </section>
+    <section class="view" id="view-admin">
+      <div class="page-intro"><div class="eyebrow muted">RESTRICTED ADMINISTRATOR WORKSPACE</div><h1>Platform<br><em>administration.</em></h1><p>Manage identity verification, API approvals and monitoring, users, and auditable activity.</p><p class="muted" id="adminPermissionSummary"></p><div class="form-actions"><button class="primary-button" data-view="revenue" id="adminRevenueBtn">Open revenue dashboard →</button><button class="outline-button" id="reloadAdminBtn">Refresh all</button></div></div>
+      <div class="card billing-table-card" id="adminVerificationCard"><div class="card-heading"><div><span class="eyebrow muted">VERIFICATION MANAGEMENT</span><h3>Student and organisation review</h3></div></div><div id="adminVerificationList"></div></div>
+      <div class="card billing-table-card" id="adminApiRequestsCard"><div class="card-heading"><div><span class="eyebrow muted">API INTEGRATION REQUESTS</span><h3>Review organisation applications</h3></div></div><div id="adminApiRequests"></div></div>
+      <div class="card billing-table-card" id="adminApiClientsCard"><div class="card-heading"><div><span class="eyebrow muted">API KEY MONITORING</span><h3>Approved organisation credentials</h3></div></div><div id="adminApiClients"></div><h3>Recent API activity</h3><div id="adminApiActivity"></div></div>
+      <div class="card billing-table-card" id="adminApprovalsCard" hidden><div class="card-heading"><div><span class="eyebrow muted">FINANCE APPROVALS (MAKER–CHECKER)</span><h3>Refunds, payouts and plan changes</h3></div></div><p class="muted" id="adminApprovalsNote"></p><div id="adminApprovalsList"></div></div><div class="card billing-table-card" id="adminAuditCard"><div class="card-heading"><div><span class="eyebrow muted">AUDIT</span><h3>Recent activity</h3></div></div><form id="adminAuditFilterForm" class="form-grid"><label>Action contains<input name="action" maxlength="80" placeholder="e.g. VERIFICATION"></label><label>Actor ID<input name="actor" maxlength="80"></label><label>From<input name="from" type="date"></label><label>To<input name="to" type="date"></label><button class="outline-button">Filter audit log</button></form><div id="adminAuditReview" class="demo-notice-box"></div><form id="adminAuditReviewForm" hidden><label>Review notes<input name="notes" maxlength="400" placeholder="Weekly review: nothing unusual"></label><button class="outline-button">Mark audit log reviewed</button></form><div id="adminAuditList"></div><button class="outline-button" id="adminAuditMoreBtn" hidden>Load older entries</button></div>
+      <div class="card billing-table-card" id="adminVideoCard"><div class="card-heading"><div><span class="eyebrow muted">CONTENT MODERATION</span><h3>Learning resources</h3></div></div><div id="adminVideoList"></div></div>
+      <div class="card billing-table-card" id="adminPrivilegeCard" hidden><h3>Administrator privilege management</h3><form id="adminCreateForm" class="form-grid"><label>Full name<input name="name" required maxlength="100"></label><label>Email<input name="email" type="email" required></label><label>Temporary password<input name="password" type="password" minlength="8" required autocomplete="new-password"></label><fieldset class="permission-grid"><legend>Permissions (least privilege by default)</legend><label class="checkbox-row"><input type="checkbox" name="perm" value="verification" checked> Verification review</label><label class="checkbox-row"><input type="checkbox" name="perm" value="api_review"> API review</label><label class="checkbox-row"><input type="checkbox" name="perm" value="content" checked> Content moderation</label><label class="checkbox-row"><input type="checkbox" name="perm" value="credentials"> Credential revocation</label><label class="checkbox-row"><input type="checkbox" name="perm" value="finance"> Finance (maker)</label><label class="checkbox-row"><input type="checkbox" name="perm" value="audit" checked> Audit log</label></fieldset><button class="primary-button">Create administrator</button></form><div id="adminAccountsList"></div><h3>Platform settings</h3><form id="adminSettingsForm" class="form-grid"><label>Verification document retention (days)<input name="documentRetentionDays" type="number" min="30" max="3650" required></label><label>Finance approval threshold (₹) — admin refunds/payouts above this need owner approval<input name="financeApprovalThresholdInr" type="number" min="0" max="1000000" required></label><label>Verification review SLA (hours)<input name="verificationSlaHours" type="number" min="12" max="720" required></label><button class="outline-button">Save platform settings</button></form></div>
+      <div class="card billing-table-card" id="developerKeysCard" hidden><h3>Platform owner developer credentials</h3><form id="developerKeyForm"><label>Credential name<input name="name" required maxlength="80"></label><button class="primary-button">Generate developer key</button></form><div id="developerKeyResult" class="demo-notice-box" hidden></div><div id="developerKeysList"></div><h4>Developer API usage</h4><div id="developerApiActivity"></div></div>
+    </section>
+    <section class="view" id="view-billing">
+      <div class="page-intro"><div class="eyebrow muted">VERIFIED ORGANISATION ACCOUNT</div><h1>Billing &amp;<br><em>subscription.</em></h1><p>Manage plans, usage, invoices, and payment history. Essential student services remain free.</p></div>
+      <div id="billingDemoBanner" class="demo-notice-box"></div><div class="billing-summary-grid" id="billingSummary"></div>
+      <div class="section-heading"><div><div class="eyebrow muted">CONFIGURABLE ORGANISATION PLANS</div><h2>Available plans</h2></div></div><div class="billing-plan-grid" id="billingPlans"></div>
+      <div class="card billing-table-card"><div class="card-heading"><div><span class="eyebrow muted">AUDITABLE RECORDS</span><h3>Invoices &amp; payment history</h3></div></div><div class="ledger-table-wrap"><table><thead><tr><th>INVOICE / TRANSACTION</th><th>DATE</th><th>STATUS</th><th>AMOUNT</th></tr></thead><tbody id="billingRows"></tbody></table></div></div>
+    </section>
+    <section class="view" id="view-revenue">
+      <div class="page-intro"><div class="eyebrow muted">ADMINISTRATOR ONLY · FINANCIAL OVERVIEW</div><h1>Revenue &amp;<br><em>transactions.</em></h1><p>Received revenue is separate from pending payments, refunds, and projected recurring value.</p></div>
+      <div id="revenueDemoBanner" class="demo-notice-box"></div><div class="billing-summary-grid" id="revenueSummary"></div>
+      <div class="card billing-table-card"><div class="card-heading"><div><span class="eyebrow muted">REVENUE BY CUSTOMER CATEGORY</span><h3>Received revenue (INR)</h3></div></div><div id="revenueCategories" class="revenue-category-grid"></div></div>
+    </section>
+
+    <footer class="app-footer"><span>© 2026 Dhaari V2 · Learning-to-Livelihood Prototype</span><span><span class="footer-dot"></span> Your data is protected by design</span></footer>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+<script src="/i18n.js"></script>
+<script src="/offline.js"></script>
+<script src="/app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol !== 'file:') { navigator.serviceWorker.register('/sw.js').then(reg => reg.update()).catch(() => {}); }
+if (location.protocol === 'file:') {
+  document.addEventListener('DOMContentLoaded', () => {
+    document.body.insertAdjacentHTML('afterbegin', '<div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#b3261e;color:#fff;padding:14px 18px;font:600 14px/1.5 system-ui,sans-serif;text-align:center">Dhaari must be opened through its server, not by double-clicking index.html. Run START_DHAARI.bat (Windows) or <code>npm start</code>, then open http://localhost:3000</div>');
+  });
+}
+</script>
+</body></html>

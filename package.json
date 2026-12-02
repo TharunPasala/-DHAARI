@@ -1,0 +1,18 @@
+{
+  "name": "dhaari-v3",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Dhaari: voice-first career and entitlement platform with a hash-chained trust ledger (DRUNIX-ready).",
+  "scripts": {
+    "start": "node server.js",
+    "build:netlify": "node scripts/netlify-build.js",
+    "test": "node --test test/*.test.js",
+    "admin:bootstrap": "node scripts/bootstrap-admin.js",
+    "admin:reset-password": "node scripts/reset-admin-password.js",
+    "test:chaincode": "cd chaincode/dhaari && go test ./...",
+    "admin:transfer-owner": "node scripts/transfer-owner.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
