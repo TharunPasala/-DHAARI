@@ -8,4 +8,6 @@ Administrator setup: [ADMIN_SETUP.md](ADMIN_SETUP.md). Administrator roles, perm
 
 Netlify deployment: [NETLIFY_DEPLOYMENT.md](NETLIFY_DEPLOYMENT.md). Full backend deployment and admin setup: [BACKEND_DEPLOYMENT.md](BACKEND_DEPLOYMENT.md). Netlify hosts the frontend; deploy the Node.js API with persistent storage, then set `DHAARI_API_ORIGIN` in Netlify.
 
+Vercel deployment with the same persistent backend: [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md).
+
 Business model and gateway status: [BILLING_INTEGRATION.md](BILLING_INTEGRATION.md). Live payment processing is not enabled.

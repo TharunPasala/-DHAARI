@@ -32,7 +32,15 @@ npm run admin:bootstrap
 
 Enter the platform owner's name, email, optional mobile number, and a strong password when prompted. Run it in the deployed service environment so it uses the same `DHAARI_DATABASE_PATH` on `/var/data`. This is a one-time command; it refuses to create a second platform owner. Store the credentials in a password manager.
 
-## 4. Connect Netlify to the API
+## 4. Connect the frontend to the API
+
+Choose one frontend host:
+
+### Vercel
+
+Follow [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md) to import this same repository into Vercel and set `DHAARI_API_ORIGIN`. The Vercel configuration proxies `/api/*` to this backend.
+
+### Netlify
 
 In Netlify, open the site's environment variables and add `DHAARI_API_ORIGIN` with the Render API origin only, such as `https://dhaari-api.onrender.com`. Set its scope to **Builds**. Do not add `/api` to the value.
 
