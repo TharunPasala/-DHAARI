@@ -155,12 +155,14 @@ function publicUser(u) {
   };
 }
 
+const WRITABLE_ROOT = process.env.VERCEL ? '/tmp/dhaari' : ROOT;
+
 function createApp({
-  dbPath = process.env.DHAARI_DATABASE_PATH || path.join(ROOT, 'data', 'dhaari_v3.sqlite'),
+  dbPath = process.env.DHAARI_DATABASE_PATH || path.join(WRITABLE_ROOT, 'data', 'dhaari_v3.sqlite'),
   storePath,
   graphPath = path.join(ROOT, 'data', 'skill-graph.json'),
-  uploadDir = process.env.DHAARI_VIDEO_UPLOAD_DIR || path.join(ROOT, 'uploads', 'videos'),
-  privateDocumentDir = process.env.DHAARI_PRIVATE_DOCUMENT_DIR || path.join(ROOT, 'data', 'private-documents'),
+  uploadDir = process.env.DHAARI_VIDEO_UPLOAD_DIR || path.join(WRITABLE_ROOT, 'uploads', 'videos'),
+  privateDocumentDir = process.env.DHAARI_PRIVATE_DOCUMENT_DIR || path.join(WRITABLE_ROOT, 'data', 'private-documents'),
   now = () => Date.now()
 } = {}) {
   // Backwards-compatible isolated test harnesses used storePath before the V3 SQLite API.
