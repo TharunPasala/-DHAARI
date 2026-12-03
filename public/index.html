@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee"><title>Dhaari V3 — Learning to Livelihood</title>
-  <link rel="manifest" href="/manifest.json">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <!-- Welcome, Language Selection & Authentication Gate -->
@@ -448,9 +448,10 @@
 </div>
 
 <div class="modal-backdrop" id="modalBackdrop" hidden><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
-<script src="/i18n.js"></script>
-<script src="/offline.js"></script>
-<script src="/app.js"></script>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="offline.js"></script>
+<script src="app.js"></script>
 <script>
 if ('serviceWorker' in navigator && location.protocol !== 'file:') { navigator.serviceWorker.register('/sw.js').then(reg => reg.update()).catch(() => {}); }
 if (location.protocol === 'file:') {

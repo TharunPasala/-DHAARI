@@ -24,9 +24,11 @@ const publishDir = path.join(root, 'dist');
 fs.rmSync(publishDir, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'public'), publishDir, { recursive: true });
 const redirectsPath = path.join(publishDir, '_redirects');
+const configJsPath = path.join(publishDir, 'config.js');
+fs.writeFileSync(configJsPath, `window.DHAARI_API_ORIGIN = ${JSON.stringify(backendOrigin)};\n`, 'utf8');
 if (backendOrigin) {
   fs.writeFileSync(redirectsPath, `/api/* ${backendOrigin}/api/:splat 200!\n`, 'utf8');
-  console.log(`API requests will be proxied to ${backendOrigin}`);
+  console.log(`API requests will be proxied/routed to ${backendOrigin}`);
 } else {
   fs.rmSync(redirectsPath, { force: true });
   console.warn('DHAARI_API_ORIGIN is unset. The static site can deploy, but API features need a separately hosted backend.');

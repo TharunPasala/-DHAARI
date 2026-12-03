@@ -969,10 +969,28 @@ function createApp({
     }
   };
 
+  const corsOrigins = String(process.env.DHAARI_CORS_ORIGIN || '*').split(',').map(s => s.trim()).filter(Boolean);
+  const applyCorsHeaders = (req, res) => {
+    const reqOrigin = req.headers.origin;
+    if (corsOrigins.includes('*')) {
+      res.setHeader('Access-Control-Allow-Origin', '*');
+    } else if (reqOrigin && corsOrigins.includes(reqOrigin)) {
+      res.setHeader('Access-Control-Allow-Origin', reqOrigin);
+      res.setHeader('Vary', 'Origin');
+    }
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Access-Reason, X-Api-Key, X-Developer-Key');
+  };
+
   const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
     try {
       if (url.pathname.startsWith('/api/')) {
+        applyCorsHeaders(req, res);
+        if (req.method === 'OPTIONS') {
+          res.writeHead(204);
+          return res.end();
+        }
         const documentDownload=url.pathname.match(/^\/api\/admin\/verification-documents\/([A-Z0-9-]+)$/i);
         if(req.method==='GET'&&documentDownload){const docAuth=requirePermission(req,'verification'),accessReason=String(req.headers['x-access-reason']||'').trim();if(accessReason.length<10||accessReason.length>300)throw new HttpError(422,'State why you are opening this document (10–300 characters) in the X-Access-Reason header.');const doc=db.prepare('SELECT * FROM verification_documents WHERE id=? AND deleted_at IS NULL').get(documentDownload[1]);if(!doc)throw new HttpError(404,'Verification document not found.');const data=readDocument(privateDocumentDir,doc.storage_name,doc.wrapped_key);if(crypto.createHash('sha256').update(data).digest('hex')!==doc.sha256)throw new HttpError(500,'Stored document integrity check failed.');audit(docAuth.user.id,docAuth.user.admin_level,'VERIFICATION_DOCUMENT_ACCESSED','verification_document',doc.id,`Opened document type=${doc.document_type} for request=${doc.request_id}; reason=${accessReason.replace(/[\r\n]+/g,' ')}`);applySecurityHeaders(res);res.writeHead(200,{'Content-Type':doc.mime_type,'Content-Length':data.length,'Content-Disposition':`attachment; filename="${doc.document_type}-${doc.id}.bin"`,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'});res.end(data);return;}
         const videoStream = url.pathname.match(/^\/api\/videos\/([A-Z0-9-]+)\/stream$/i);
