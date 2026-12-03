@@ -1045,4 +1045,10 @@ if (require.main === module) {
   createApp().server.listen(PORT, () => console.log(`Dhaari V3 running at http://localhost:${PORT}`));
 }
 
-module.exports = { createApp };
+let vercelServer;
+const handler = (req, res) => {
+  if (!vercelServer) vercelServer = createApp().server;
+  vercelServer.emit('request', req, res);
+};
+handler.createApp = createApp;
+module.exports = handler;
