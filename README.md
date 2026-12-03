@@ -1,4 +1,5 @@
 # DHAARI V3
+website link:https://dhaari-wep3-8jsoxi7oa-dune-7d81.vercel.app
 
 Student-focused Learning-to-Livelihood platform. Essential student access remains free.
 
