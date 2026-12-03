@@ -168,6 +168,19 @@ function createApp({
   // Backwards-compatible isolated test harnesses used storePath before the V3 SQLite API.
   if (storePath && dbPath === path.join(ROOT, 'data', 'dhaari_v3.sqlite')) dbPath = path.join(path.dirname(storePath), 'dhaari_v3.sqlite');
   const { db, audit } = openDatabase(dbPath);
+  if (process.env.DHAARI_OWNER_EMAIL && process.env.DHAARI_OWNER_PASSWORD) {
+    const ownerExists = db.prepare("SELECT 1 FROM users WHERE role='admin' AND admin_level='superadmin' LIMIT 1").get();
+    if (!ownerExists) {
+      const ownerEmail = String(process.env.DHAARI_OWNER_EMAIL).trim().toLowerCase();
+      const ownerName = String(process.env.DHAARI_OWNER_NAME || 'Platform Owner').trim();
+      const ownerId = `USR-OWNER-${crypto.randomBytes(6).toString('hex').toUpperCase()}`;
+      db.prepare(`INSERT INTO users(id,role,admin_level,name,mobile,email,password_hash,verified,verification_status,language,created_at)
+        VALUES(?,'admin','superadmin',?,NULL,?,?,1,'Verified','English',?)`).run(
+        ownerId, ownerName, ownerEmail, hashPassword(process.env.DHAARI_OWNER_PASSWORD), new Date(now()).toISOString()
+      );
+      audit(ownerId, 'superadmin', 'SUPERADMIN_BOOTSTRAPPED', 'user', ownerId, 'Auto-bootstrapped from environment variables');
+    }
+  }
   const graph = loadGraph(JSON.parse(fs.readFileSync(graphPath, 'utf8')));
   const pendingOtps = new Map();
   const revokedTokens = new Set();
